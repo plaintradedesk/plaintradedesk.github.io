@@ -317,7 +317,7 @@
     {
       "id": "ACT_CLAIM_INPUT_REMISSION",
       "text": "If you import US goods to make, process or package something in Canada, or to use in mining, quarrying or oil and gas, claim surtax remission (code 25-0466C, or 25-0466S02 for mining and extraction).",
-      "note": "The counter-tariff on these inputs can be remitted under the United States Surtax Remission Order (2025). Claim within four years of import; if you did not claim at import, adjust the declaration for a refund (CBSA Customs Notice 26-26). Certain trailers lose this relief for goods imported from 1 December 2026, and certain aluminum extrusions, aluminum wire and paperboard from 1 February 2027; Schedule 7 of Finance's Remission List names the tariff lines. Keep records showing how the goods were used.",
+      "note": "The counter-tariff on these inputs can be remitted under the United States Surtax Remission Order (2025). Claim within four years of import; if you did not claim at import, adjust the declaration for a refund (CBSA Customs Notice 26-26). Certain trailers imported on or after 1 December 2026 no longer qualify, and certain aluminum extrusions, aluminum wire and paperboard lose this relief from 1 February 2027; Schedule 7 of Finance's Remission List names the tariff lines. Keep records showing how the goods were used.",
       "by": "Now",
       "urgent": false,
       "doors": [
@@ -330,7 +330,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-11-18"
+      "reviewed": "2026-12-01"
     },
     {
       "id": "ACT_CLAIM_METALS_REMISSION",

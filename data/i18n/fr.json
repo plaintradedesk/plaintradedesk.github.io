@@ -946,7 +946,7 @@
       "t": ""
     },
     "shocks.CA_RETAL_2026-09.plain": {
-      "en": "Canada is answering with its own taxes on American goods, which took effect on Tuesday 8 September, the day after Labour Day. The list was published 25 August: steel, dairy, appliances, farm equipment, paper, electronics and more, covering 27.6 billion dollars of what Canada buys from the US. Each product gets matched to whatever rate the US is charging on the equivalent Canadian good, so some items carry 15 percent, some 25, some 50. If your business brings in American parts or materials to make or process something here, or since 9 November to use in mining, quarrying or oil and gas, the counter-tax on them can be refunded, or not charged at all, if it is claimed within four years. A few goods that are made in Canada are losing that relief: certain trailers from 1 December, and certain aluminum extrusions, aluminum wire and paperboard from 1 February. Ask your customs broker about remission.",
+      "en": "Canada is answering with its own taxes on American goods, which took effect on Tuesday 8 September, the day after Labour Day. The list was published 25 August: steel, dairy, appliances, farm equipment, paper, electronics and more, covering 27.6 billion dollars of what Canada buys from the US. Each product gets matched to whatever rate the US is charging on the equivalent Canadian good, so some items carry 15 percent, some 25, some 50. If your business brings in American parts or materials to make or process something here, or since 9 November to use in mining, quarrying or oil and gas, the counter-tax on them can be refunded, or not charged at all, if it is claimed within four years. A few goods that are made in Canada are losing that relief: certain trailers brought in since 1 December no longer get it, and certain aluminum extrusions, aluminum wire and paperboard lose it on 1 February. Ask your customs broker about remission.",
       "t": ""
     },
     "shocks.CA_RETAL_2026-09.operator": {
@@ -994,7 +994,7 @@
       "t": ""
     },
     "shocks.CA_RETAL_2026-09.facts[4].value": {
-      "en": "Surtax on US goods imported for use in Canada in manufacturing or processing any good, producing an agricultural product, packaging food or drink, or, since 9 November 2026, mining, quarrying or oil and gas extraction can be remitted under the United States Surtax Remission Order (2025), as amended by SOR/2026-235. CBSA code 25-0466C, or 25-0466S02 for mining, quarrying and extraction; claim within four years of importation. Certain trailers lose this relief for goods imported from 1 December 2026, and certain paperboard and aluminum extrusions, wire, tubes and pipes from 1 February 2027",
+      "en": "Surtax on US goods imported for use in Canada in manufacturing or processing any good, producing an agricultural product, packaging food or drink, or, since 9 November 2026, mining, quarrying or oil and gas extraction can be remitted under the United States Surtax Remission Order (2025), as amended by SOR/2026-235. CBSA code 25-0466C, or 25-0466S02 for mining, quarrying and extraction; claim within four years of importation. Certain trailers imported on or after 1 December 2026 no longer qualify, and certain paperboard and aluminum extrusions, wire, tubes and pipes lose this relief from 1 February 2027",
       "t": ""
     },
     "shocks.CA_SUPPORT_2026-08.title": {
@@ -1462,7 +1462,7 @@
       "t": ""
     },
     "actions.ACT_CLAIM_INPUT_REMISSION.note": {
-      "en": "The counter-tariff on these inputs can be remitted under the United States Surtax Remission Order (2025). Claim within four years of import; if you did not claim at import, adjust the declaration for a refund (CBSA Customs Notice 26-26). Certain trailers lose this relief for goods imported from 1 December 2026, and certain aluminum extrusions, aluminum wire and paperboard from 1 February 2027; Schedule 7 of Finance's Remission List names the tariff lines. Keep records showing how the goods were used.",
+      "en": "The counter-tariff on these inputs can be remitted under the United States Surtax Remission Order (2025). Claim within four years of import; if you did not claim at import, adjust the declaration for a refund (CBSA Customs Notice 26-26). Certain trailers imported on or after 1 December 2026 no longer qualify, and certain aluminum extrusions, aluminum wire and paperboard lose this relief from 1 February 2027; Schedule 7 of Finance's Remission List names the tariff lines. Keep records showing how the goods were used.",
       "t": ""
     },
     "actions.ACT_CLAIM_INPUT_REMISSION.by": {
