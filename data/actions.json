@@ -18,7 +18,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_ASK_WORK_SHARING",
@@ -39,7 +39,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_READ_STANDARDS_EARLY",
@@ -59,7 +59,7 @@
       ],
       "family": false,
       "refer": "employment_standards",
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_PRICES_MOVE_SEPTEMBER",
@@ -82,7 +82,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_WAIT_FOR_THE_GAZETTE",
@@ -105,7 +105,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_CHOOSE_A_DIRECTION",
@@ -125,7 +125,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_ASK_AT_OFFER_STAGE",
@@ -145,7 +145,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_TIMING_RISK_NOT_TARIFFS",
@@ -165,7 +165,7 @@
       ],
       "family": false,
       "refer": "financial_advisor",
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_ANNOUNCED_IS_NOT_IN_FORCE",
@@ -185,7 +185,7 @@
       ],
       "family": false,
       "refer": "financial_advisor",
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_FIXED_INCOME_WATCH_CANADA",
@@ -205,7 +205,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_WAIT_ON_A_BIG_PURCHASE",
@@ -225,7 +225,7 @@
       ],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_ANSWER_THE_CHILDREN",
@@ -249,7 +249,7 @@
       ],
       "family": true,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_HOURS_CUT_FIRST_CALLS",
@@ -270,7 +270,7 @@
       ],
       "family": true,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_TARIFF_CLAUSE_IN_QUOTES",
@@ -289,7 +289,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_REVIEW_OPEN_POS",
@@ -312,7 +312,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_CLAIM_INPUT_REMISSION",
@@ -350,7 +350,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-11-18"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_DOCUMENT_US_CONTENT",
@@ -372,7 +372,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-11-01"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_CLAIM_IEEPA_REFUND",
@@ -390,7 +390,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-11-01"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_FORESTRY_SUPPORT_BDC",
@@ -429,7 +429,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_CHECK_YOUR_OWN_LINES",
@@ -447,7 +447,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_ASSEMBLE_EVIDENCE_PACK",
@@ -465,7 +465,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_USE_A_BROKER_OR_RULING",
@@ -484,7 +484,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_LOCAL_TARIFF_HUBS",
@@ -502,7 +502,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_AUTO_AND_PARTS_IN_PEEL",
@@ -522,12 +522,12 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_MAP_YOUR_AREA",
       "text": "Look up your own neighbourhood's exposure on the University of Toronto's mappingtariffs.org.",
-      "note": "It maps business counts and employment exposure down to the dissemination area. Note that its underlying data predates the August 2026 escalation.",
+      "note": "It maps business counts and employment exposure down to the dissemination area. Its map, updated in September 2026, counts the US tariffs in effect on 29 September, the Section 338 duties included; its authors say they have not yet modelled Canada's counter-tariffs.",
       "by": "Ongoing",
       "urgent": false,
       "doors": [
@@ -540,7 +540,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_WATCH_THE_GAZETTE",
@@ -558,7 +558,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-25"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_WATCH_DELIVERY_MECHANISM",
@@ -576,7 +576,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-16"
+      "reviewed": "2026-12-08"
     },
     {
       "id": "ACT_WATCH_S338_CHALLENGE",
@@ -594,7 +594,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-10-25"
+      "reviewed": "2026-12-08"
     }
   ]
 }
