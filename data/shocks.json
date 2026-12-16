@@ -928,6 +928,114 @@
       ]
     },
     {
+      "id": "CA_CANNED_VEG_2026-12",
+      "title": "Global safeguard on imported canned vegetables, now covering the United States",
+      "status": "inforce",
+      "evidence_class": "instrument",
+      "effective": "2026-12-01",
+      "verified": "2026-12-16",
+      "dates": [
+        {
+          "date": "2027-02-01",
+          "kind": "review",
+          "what": "Trade Tribunal inquiry into excluding certain canned vegetables from the measure to begin by this date, per Finance Canada's release of 25 November 2026"
+        },
+        {
+          "date": "2027-12-01",
+          "kind": "starts",
+          "what": "Period 2: quota rises to 3,315,000 kg a quarter and the over-quota surtax falls to 45 percent (SOR/2026-238, Schedule 1.1)"
+        },
+        {
+          "date": "2028-12-01",
+          "kind": "starts",
+          "what": "Period 3: over-quota surtax falls to 40 percent, with four shorter subperiods to 17 June 2029 (SOR/2026-238, Schedule 1.1)"
+        },
+        {
+          "date": "2029-06-17",
+          "kind": "ends",
+          "what": "Last day of the last quota subperiod in the order's schedule; Finance Canada and CBSA give this as the end of the measure"
+        }
+      ],
+      "sectors": [
+        "food"
+      ],
+      "doors": [
+        "business",
+        "policy"
+      ],
+      "facts": [
+        {
+          "label": "In force since",
+          "value": "1 December 2026, replacing a 10 percent provisional surtax in force since 19 June 2026"
+        },
+        {
+          "label": "Goods",
+          "value": "Canned corn, peas, green beans, wax beans, peas and carrots, mixed vegetables, white, black, red and pinto beans, and chickpeas, in 14 tariff lines of heading 2005"
+        },
+        {
+          "label": "Over-quota surtax",
+          "value": "50 percent of the value for duty to 30 November 2027, 45 percent to 30 November 2028, 40 percent to 17 June 2029; nothing within the quota"
+        },
+        {
+          "label": "Quota",
+          "value": "3,250,000 kg a quarter in the first year (13,000,000 kg), 3,315,000 kg a quarter in the second (13,260,000 kg), 7,374,012 kg over the last six and a half months"
+        },
+        {
+          "label": "US share",
+          "value": "11 percent of each subperiod reserved for US goods: 357,500 kg a quarter in the first year, 364,650 kg in the second; US goods may also use the shared pool"
+        },
+        {
+          "label": "Not applicable to",
+          "value": "Canada, Mexico, Chile, Israel and CIFTA beneficiaries, Colombia, Korea, Panama, Peru, developing countries"
+        }
+      ],
+      "plain": "Since 1 December 2026, canned corn, peas, green beans, wax beans, mixed vegetables, beans and chickpeas brought into Canada from most countries, the United States included, fall under a yearly limit. Up to the limit they come in with no extra charge. Above it they carry an extra charge of 50 percent of their value, falling to 45 percent from December 2027 and 40 percent from December 2028, and the measure ends on 17 June 2029. A share of the limit is kept for US goods. This is not a counter-tariff and has nothing to do with the dispute over US tariffs: it is a temporary safeguard, which Canada can use under trade law when a surge of imports seriously hurts its own producers, here Canadian vegetable canners. It is on this site because US goods are now covered by it, which they were not before December, and because importers, food packagers and US exporters will feel it. Glass jars, fresh, dried and frozen vegetables, and ready meals are not covered.",
+      "operator": "A final safeguard in the form of a tariff rate quota on the canned vegetables in tariff classification numbers 2005.40.00.00, 2005.51.90.19, 2005.51.90.90, 2005.59.00.00, 2005.80.00.00, 2005.99.11.00, 2005.99.19.00, 2005.99.20.19, 2005.99.20.99, 2005.99.90.15, 2005.99.90.18, 2005.99.90.19, 2005.99.90.98 and 2005.99.90.99, in force from 1 December 2026 to 17 June 2029. Goods in glass jars are not covered (CBSA says the measure applies only to the listed vegetables in metal cans), nor are fresh, dried or frozen vegetables, ready-to-eat meals where vegetables are not the main component, or purées, powders, juices, spreads, dips and pastes. Goods originating in Mexico, Chile, Israel or another CIFTA beneficiary, Colombia, Korea, Panama, Peru or a listed developing country are outside it. Goods from the United States, the European Union, Thailand and everywhere else are inside it. Under the provisional measure from 19 June to 30 November 2026, US goods were exempt.\n\nShipments within the quota need a shipment-specific import permit from Global Affairs Canada under item 196 of the Import Control List, valid when the goods are accounted for. A shipment without one counts as over quota and pays the surtax: 50 percent of the value for duty to 30 November 2027, 45 percent to 30 November 2028 and 40 percent to 17 June 2029, on top of any customs, anti-dumping or countervailing duty. Permits go first come, first served to Canadian residents, in net kilograms, up to 15 days before the expected date of entry, valid for up to 30 days. The quota is released in four subperiods a year. Of each, 11 percent is reserved for US goods, 9 percent for the European Union and 14 percent for Thailand, and 66 percent is a shared pool that reserved countries can also draw on once their own share is used up. The US reserve is 357,500 kg in each quarter of the first year (1 December 2026 to 30 November 2027) and 364,650 kg in each quarter of the second, per Global Affairs Canada's notice. Unused amounts carry over to the next subperiod but not into the next year. Global Affairs publishes daily quota use. Shipments not covered by a valid permit enter under General Import Permit No. 100.\n\nAt the border, use safeguard code 26135B for goods imported under a valid permit and 26135C for goods without one. Enter the amount in field 87 \"Safeguard\" of the CAD, not field 85 \"Surtax\". Duties Relief and Duty Drawback are available for the surtax, subject to CUSMA. CBSA says goods of US or Mexican origin are not subject to CUSMA's limits, so they may get full relief if the CUSMA criteria are met (Memorandum D7-4-3). The rate itself cannot be appealed, but a re-determination by an officer can be reviewed under section 60 of the Customs Act if you ask within 90 days. Confirm classification, origin and permit timing with a customs broker before the goods ship.",
+      "policy": "A global safeguard under section 55 of the Customs Tariff, on the Canadian International Trade Tribunal's report of 9 September 2026, which found that a surge of canned vegetable imports had seriously injured domestic producers and found no surge in frozen vegetables. It is a domestic trade remedy on imports from many countries, under different law from the counter-tariffs on US goods, and is not a counter-measure. It is here because the United States is covered, with its own reserved share of the quota, and because Canadian importers, packagers and US exporters feel it. The other safeguard on this site, the provisional surtax on cabinets and vanities (CA_CABINETS_2026-07), followed the same Tribunal process. This measure differs from it in being final rather than provisional, in taking the form of a quota with an over-quota surtax rather than a flat surtax, and in including the United States.\n\nThe instrument chain. The Order Referring the Matter of the Importation of Certain Vegetable Goods to the Tribunal (P.C. 2026-209, 13 March 2026) started the inquiry. The Certain Canned Vegetable Goods Surtax Order, SOR/2026-135 (P.C. 2026-645, registered 19 June 2026), imposed a provisional surtax of 10 percent and exempted goods originating in the United States, Mexico, Chile, Israel or another CIFTA beneficiary (CBSA Customs Notice 26-14). The Order Amending the Certain Canned Vegetable Goods Surtax Order, SOR/2026-238 (P.C. 2026-1090, made and registered 20 November 2026, in force 1 December), made under subsection 55(1) and paragraph 56(1)(b) of the Customs Tariff, replaced it with the final measure. It applies the surtax only to goods \"imported in a quantity that exceeds\" each subperiod's quantity plus carried-forward amounts, at the rate in column 8 of a new Schedule 1.1, and charges nothing within quota. Its rewritten paragraph 2(1)(a) to (a.2) excepts goods originating in Canada, in Mexico, Chile, Israel or another CIFTA beneficiary, and in Colombia, Korea, Panama or Peru. The United States is no longer named, and the regulatory impact analysis statement says the Tribunal found the criteria for including the United States met. Developing countries stay excepted. It repeals section 3. Subsection 1(1.7) treats goods not imported under a permit for item 196 of the Import Control List as over quota. CBSA Customs Notice 26-14, updated 28 November, says the provisional measure was replaced on 1 December, and Customs Notice 26-30 of 28 November administers the final measure. Its Appendix A lists the same 14 tariff classification numbers as Schedule 1 of SOR/2026-135.\n\nSchedule 1.1 sets three periods. Period 1, 1 December 2026 to 30 November 2027: four quarterly subperiods of 3,250,000 kg at 50 percent over quota. Period 2, 1 December 2027 to 30 November 2028: 3,315,000 kg each at 45 percent. Period 3, 1 December 2028 to 17 June 2029, at 40 percent: subperiods of 1 December to 19 January, 20 January to 10 March, 11 March to 29 April, and 30 April to 17 June. The table prints 1,852,767 kg against the first three and 1,815,711 kg against the last. Global Affairs Canada's Notice to Importers No. 1171 of 27 November reads it the same way: equal volumes of 1,852,767 kg for the first three, 1,815,711 kg for the shorter last one, and 7,374,012 kg for the year. In every period, 11 percent of each subperiod is reserved for the United States, 9 percent for the European Union, 14 percent for Thailand, and 66 percent is not reserved. The statement gives annual quotas of 13,000,000, 13,260,000 and 13,525,200 kg, the last a full-year figure of which Period 3 covers 199 days. The order has no expiry clause of its own; its schedule ends on 17 June 2029, Finance Canada's release of 25 November says the measure \"will remain in effect until June 17, 2029\", and CBSA says the order applies to that date.\n\nThree companion instruments. SOR/2026-240, Order Amending the Import Control List (2026-4) (P.C. 2026-1092), adds item 196. SOR/2026-237, made by the Minister of Foreign Affairs on 17 November and registered 18 November, adds item 100 to General Import Permit No. 100. Both are in force 1 December and repeal their new items on 18 June 2029. SOR/2026-239, the Certain Canned Vegetable Goods Surtax Refund Order (P.C. 2026-1091), refunds provisional surtax paid under the order as it read on 19 June 2026 on goods from Colombia, Korea, Panama and Peru, which the final measure excludes. P.C. 2026-1093, of 20 November 2026, under paragraph 20(2)(a) of the Canadian International Trade Tribunal Act, refers to the Tribunal an inquiry into excluding certain canned vegetable goods from the order. Exclusions would cover goods with no current domestic source of supply and no commercially viable plan for domestic production. Finance Canada's release says the inquiry is \"to begin by February 1, 2027\". The annexed referral order is not published in the Orders in Council database, and as of 16 December 2026 the Tribunal's page of active safeguard inquiries lists no notice for it, so no report date is known.",
+      "sources": [
+        {
+          "label": "Order Amending the Certain Canned Vegetable Goods Surtax Order, SOR/2026-238, Canada Gazette Part II, 2 December 2026",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors238-eng.html"
+        },
+        {
+          "label": "Certain Canned Vegetable Goods Surtax Order, SOR/2026-135, the provisional measure, Canada Gazette Part II, 1 July 2026",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors135-eng.html"
+        },
+        {
+          "label": "Certain Canned Vegetable Goods Surtax Refund Order, SOR/2026-239",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors239-eng.html"
+        },
+        {
+          "label": "Order Amending the Import Control List (2026-4), SOR/2026-240, item 196",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors240-eng.html"
+        },
+        {
+          "label": "Order Amending General Import Permit No. 100, SOR/2026-237",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors237-eng.html"
+        },
+        {
+          "label": "CBSA Customs Notice 26-30, the final safeguard measure, 28 November 2026",
+          "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-30-eng.html"
+        },
+        {
+          "label": "CBSA Customs Notice 26-14, the provisional measure (updated 28 November 2026)",
+          "url": "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-14-eng.html"
+        },
+        {
+          "label": "Global Affairs Canada, Notice to Importers No. 1171, certain canned vegetables (item 196), 27 November 2026",
+          "url": "https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1171.aspx?lang=eng"
+        },
+        {
+          "label": "Finance Canada, final safeguard measure on canned vegetables imports, 25 November 2026",
+          "url": "https://www.canada.ca/en/department-finance/news/2026/11/canada-moves-forward-with-final-safeguard-measure-on-canned-vegetables-imports-to-protect-canadian-producers.html"
+        },
+        {
+          "label": "Orders in Council, P.C. 2026-1093, referral of the exclusion inquiry to the Tribunal, 20 November 2026",
+          "url": "https://orders-in-council.canada.ca/attachment.php?attach=49298&lang=en&pc-number=2026-1093"
+        }
+      ]
+    },
+    {
       "id": "TALKS_SUSPENDED_2026-08",
       "title": "Trade talks: suspended 21 August, leaders met 18 November",
       "status": "inforce",

@@ -1087,6 +1087,62 @@
       "en": "by 15 January 2027",
       "t": ""
     },
+    "shocks.CA_CANNED_VEG_2026-12.title": {
+      "en": "Global safeguard on imported canned vegetables, now covering the United States",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.plain": {
+      "en": "Since 1 December 2026, canned corn, peas, green beans, wax beans, mixed vegetables, beans and chickpeas brought into Canada from most countries, the United States included, fall under a yearly limit. Up to the limit they come in with no extra charge. Above it they carry an extra charge of 50 percent of their value, falling to 45 percent from December 2027 and 40 percent from December 2028, and the measure ends on 17 June 2029. A share of the limit is kept for US goods. This is not a counter-tariff and has nothing to do with the dispute over US tariffs: it is a temporary safeguard, which Canada can use under trade law when a surge of imports seriously hurts its own producers, here Canadian vegetable canners. It is on this site because US goods are now covered by it, which they were not before December, and because importers, food packagers and US exporters will feel it. Glass jars, fresh, dried and frozen vegetables, and ready meals are not covered.",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[0].label": {
+      "en": "In force since",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[0].value": {
+      "en": "1 December 2026, replacing a 10 percent provisional surtax in force since 19 June 2026",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[1].label": {
+      "en": "Goods",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[1].value": {
+      "en": "Canned corn, peas, green beans, wax beans, peas and carrots, mixed vegetables, white, black, red and pinto beans, and chickpeas, in 14 tariff lines of heading 2005",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[2].label": {
+      "en": "Over-quota surtax",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[2].value": {
+      "en": "50 percent of the value for duty to 30 November 2027, 45 percent to 30 November 2028, 40 percent to 17 June 2029; nothing within the quota",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[3].label": {
+      "en": "Quota",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[3].value": {
+      "en": "3,250,000 kg a quarter in the first year (13,000,000 kg), 3,315,000 kg a quarter in the second (13,260,000 kg), 7,374,012 kg over the last six and a half months",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[4].label": {
+      "en": "US share",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[4].value": {
+      "en": "11 percent of each subperiod reserved for US goods: 357,500 kg a quarter in the first year, 364,650 kg in the second; US goods may also use the shared pool",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[5].label": {
+      "en": "Not applicable to",
+      "t": ""
+    },
+    "shocks.CA_CANNED_VEG_2026-12.facts[5].value": {
+      "en": "Canada, Mexico, Chile, Israel and CIFTA beneficiaries, Colombia, Korea, Panama, Peru, developing countries",
+      "t": ""
+    },
     "shocks.TALKS_SUSPENDED_2026-08.title": {
       "en": "Trade talks: suspended 21 August, leaders met 18 November",
       "t": ""

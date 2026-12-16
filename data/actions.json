@@ -333,6 +333,26 @@
       "reviewed": "2026-12-01"
     },
     {
+      "id": "ACT_CANNED_VEG_PERMIT",
+      "text": "If you import canned corn, peas, beans, chickpeas or mixed vegetables from the United States or most other countries, get a Global Affairs Canada import permit for each shipment before it arrives, or it pays the safeguard surtax.",
+      "note": "Since 1 December 2026, a shipment counts within the quota only under a shipment-specific permit for item 196 of the Import Control List, valid when the goods are released. Without one it pays 50 percent of the value for duty to 30 November 2027. Permits go first come, first served, from 15 days before the expected date of entry; 11 percent of each quarter's quota is kept for US goods. Check Global Affairs Canada's daily quota use, and confirm the tariff line with your broker (Notice to Importers No. 1171, CBSA Customs Notice 26-30).",
+      "by": "Now",
+      "urgent": false,
+      "doors": [
+        "business"
+      ],
+      "shocks": [
+        "CA_CANNED_VEG_2026-12"
+      ],
+      "sectors": [
+        "food"
+      ],
+      "seasons": [],
+      "family": false,
+      "refer": null,
+      "reviewed": "2026-12-16"
+    },
+    {
       "id": "ACT_CLAIM_METALS_REMISSION",
       "text": "If you import US steel or aluminum to make something in Canada, check whether its surtax can be remitted.",
       "note": "Aluminum for manufacturing, or since 9 November for mining, quarrying or oil and gas, qualifies if imported before 1 July 2028 (code 25-0466C, or 25-0466S02 for mining). Certain aluminum extrusions, wire, tubes and pipes lose the manufacturing relief from 1 February 2027. Steel qualifies only if it was imported before 1 February 2026, unless it goes into motor vehicles and parts or aircraft and spacecraft, which qualify until 1 July 2028 (code 25-0466S01). Claim within four years of import, and confirm with your broker.",
