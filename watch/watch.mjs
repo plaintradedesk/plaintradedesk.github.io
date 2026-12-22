@@ -22,7 +22,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Client } from './net.mjs';
-import { contentHash } from './extract.mjs';
+import { contentHash, meaningfulText } from './extract.mjs';
 import { FEEDS, loadFactBase, isRelevant, relatedRecords } from './sources.mjs';
 import { composeBody, hasSomethingToSay, needsAPerson, summarise } from './report.mjs';
 import { dateEvents } from './dates.mjs';
@@ -169,13 +169,16 @@ export function fixtureFetch(dir) {
     // loses a source. Without one, an unnamed URL is a 404.
     const entry = manifest[url] || manifest['*'];
     if (!entry) return response(404, '', {});
-    if (entry.status && entry.status !== 200) return response(entry.status, '', {});
+    if (entry.status && !(entry.status >= 200 && entry.status < 300)) return response(entry.status, '', {});
     if (entry.error) { const e = new Error(entry.error); e.name = entry.errorName || 'Error'; throw e; }
     const headers = opts.headers || {};
     // Honour a conditional request the way a well-configured server would.
     if (entry.etag && headers['if-none-match'] === entry.etag) return response(304, '', {});
-    const body = entry.body === undefined ? '' : readFileSync(path.join(dir, entry.body), 'utf8');
-    return response(200, body, { etag: entry.etag, 'last-modified': entry.lastModified });
+    // {{url}} stands for the address asked for, so that one fixture page can be
+    // served for many sources without them all being the same document.
+    const body = entry.body === undefined ? ''
+      : readFileSync(path.join(dir, entry.body), 'utf8').replaceAll('{{url}}', url);
+    return response(entry.status || 200, body, { etag: entry.etag, 'last-modified': entry.lastModified });
   };
 }
 
@@ -229,6 +232,65 @@ async function readIssue(client, feed, issue, factBase) {
     });
   }
   return { ok: true, items, dropped };
+}
+
+/* ------------------------------------------------------------------ */
+/* Generic pages                                                       */
+
+/**
+ * Forget stored fingerprints that more than one cited address shares.
+ *
+ * Different documents cannot have the same text, so a shared fingerprint is a
+ * bot check or an empty shell that an earlier run mistook for a source. All 23
+ * federalregister.gov addresses held one from 15 September to 22 December 2026
+ * and were reported as read and unchanged throughout. Dropped whole, etag
+ * included, so the next good reading is a fresh baseline and not a move.
+ *
+ * Since markGeneric no such fingerprint is ever stored, so after the first run
+ * this finds nothing.
+ */
+export function dropSharedBaselines(sources) {
+  const count = new Map();
+  for (const s of Object.values(sources)) {
+    if (s.hash) count.set(s.hash, (count.get(s.hash) || 0) + 1);
+  }
+  const out = {};
+  const cleared = [];
+  for (const [url, s] of Object.entries(sources)) {
+    if (s.hash && count.get(s.hash) > 1) { cleared.push(url); continue; }
+    out[url] = s;
+  }
+  return { sources: out, cleared };
+}
+
+/**
+ * Turn readings that share a fingerprint into unread ones, in place.
+ *
+ * An address answering 304 takes part with its stored fingerprint, because
+ * "unchanged since the bot check" is not a reading either. Nothing here knows
+ * what any particular wall looks like, so it catches the next one as well. It
+ * cannot catch a generic page served to a single address.
+ */
+export function markGeneric(readings) {
+  const byHash = new Map();
+  for (const r of readings) {
+    if (r.kind === 'unread' || !r.hash) continue;
+    if (!byHash.has(r.hash)) byHash.set(r.hash, []);
+    byHash.get(r.hash).push(r);
+  }
+  const found = [];
+  for (const [hash, group] of byHash) {
+    if (group.length < 2) continue;
+    const seen = group.find(r => r.length !== undefined) || {};
+    found.push({ hash, count: group.length, length: seen.length, opening: seen.opening });
+    for (const r of group) {
+      r.kind = 'unread';
+      r.generic = true;
+      r.reason = `the same page came back for ${group.length} different addresses, `
+        + 'probably a bot check or an empty shell';
+    }
+  }
+  return found;
 }
 
 /* ------------------------------------------------------------------ */
@@ -430,25 +492,56 @@ export async function run(opts = {}) {
   }
 
   /* ---- half two: drift in sources already cited ---- */
+  // Read everything first, judge afterwards. Whether a page is generic can only
+  // be seen by looking across the run: one bot check looks like any other page.
+  const { sources: known, cleared } = dropSharedBaselines(state.sources);
+  const readings = [];
   for (const [url, { label, ids }] of factBase.citedBy) {
-    const prev = state.sources[url] || {};
+    const prev = known[url] || {};
     const res = await client.get(url, prev);
+    const reading = { url, label, ids, prev, kind: res.kind, reason: res.reason };
+    if (res.kind === 'ok' && res.status !== 200) {
+      // 202 and its neighbours are how some hosts serve a holding page.
+      reading.kind = 'unread';
+      reading.reason = `HTTP ${res.status}, an answer that is not the page itself`;
+    } else if (res.kind === 'ok') {
+      const text = meaningfulText(res.body);
+      Object.assign(reading, {
+        hash: contentHash(res.body), length: text.length, opening: text.slice(0, 80),
+        etag: res.etag, lastModified: res.lastModified
+      });
+    } else if (res.kind === 'unchanged') {
+      reading.hash = prev.hash;
+    }
+    readings.push(reading);
+  }
 
-    if (res.kind === 'unread') {
+  const generic = markGeneric(readings);
+  for (const r of readings) {
+    const { url, label, ids, prev } = r;
+    if (r.kind === 'unread') {
       // No new hash is recorded. The next run compares against the last
       // reading that actually succeeded, which is the only honest baseline.
-      next.sources[url] = prev;
-      unread.push({ what: label || 'cited source', url, reason: res.reason, ids });
+      // Unless that baseline is itself the generic page, in which case there is
+      // none: keeping it would call the real page "moved" when it comes back,
+      // and keeping its etag would let a 304 vouch for it.
+      next.sources[url] = r.generic && prev.hash === r.hash ? {} : prev;
+      unread.push({
+        what: label || 'cited source', url, reason: r.reason, ids,
+        ...(r.generic ? { group: r.hash } : {})
+      });
       continue;
     }
-    if (res.kind === 'unchanged') { next.sources[url] = prev; continue; }
+    if (r.kind === 'unchanged') { next.sources[url] = prev; continue; }
 
-    const hash = contentHash(res.body);
-    if (prev.hash && prev.hash !== hash) moved.push({ url, label, ids });
+    if (prev.hash && prev.hash !== r.hash) moved.push({ url, label, ids });
     next.sources[url] = {
-      hash,
-      etag: res.etag || undefined,
-      lastModified: res.lastModified || undefined,
+      hash: r.hash,
+      // Stored for the quarterly review. No rule reads it yet: a threshold for
+      // "far shorter than last time" needs real readings to be set from.
+      length: r.length,
+      etag: r.etag || undefined,
+      lastModified: r.lastModified || undefined,
       lastRead: runDate
     };
   }
@@ -471,6 +564,10 @@ export async function run(opts = {}) {
     summary: summarise(report),
     body: hasSomethingToSay(report) ? composeBody(report) : '',
     dropped,
+    // For the run log only: what the generic pages looked like, and how many
+    // stored fingerprints were thrown away for being shared.
+    generic,
+    cleared,
     counts: { cited: factBase.citedBy.size, feeds: (opts.feeds || FEEDS).length }
   };
 
@@ -552,6 +649,13 @@ if (isMain) {
     process.stdout.write(`Plain Trade Desk watcher, ${r.report.runDate}\n`);
     process.stdout.write(`  ${r.counts.feeds} feeds, ${r.counts.cited} cited sources\n`);
     process.stdout.write(`  ${r.summary}\n`);
+    if (r.cleared.length) {
+      process.stdout.write(`  ${r.cleared.length} stored fingerprints were shared between addresses and have been dropped\n`);
+    }
+    for (const p of r.generic) {
+      process.stdout.write(`  generic page ${p.hash.slice(0, 12)} for ${p.count} addresses, `
+        + `${p.length ?? 'unknown'} characters: ${JSON.stringify(p.opening ?? '')}\n`);
+    }
     if (o.showDropped) process.stdout.write('\n' + formatDropped(r.dropped));
     if (process.env.GITHUB_OUTPUT) {
       // Whether to close a quiet issue is decided from the marker in the issue

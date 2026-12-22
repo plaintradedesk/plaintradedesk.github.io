@@ -129,8 +129,8 @@ const ISSUE_BODY = {
 };
 
 /**
- * Write a fixture manifest into `dir`. Every cited URL is served the same page
- * unless `overrides` says otherwise, and the set of cited URLs comes from the
+ * Write a fixture manifest into `dir`. Every cited URL is served the same page,
+ * with its own address in it so that no two are the same document, unless `overrides` says otherwise, and the set of cited URLs comes from the
  * live data file, so this does not have to know how many there are.
  */
 function fixtures(dir, { feeds = {}, source = 'source-page.html', overrides = {} } = {}) {
@@ -378,6 +378,99 @@ const runWith = (root, dir, extra = {}) => run({
        (await runWith(tempRoot(), fixtures(path.join(tempRoot(), 'fx'), {
          overrides: { [FEEDS[0].url]: { status: 500 } }
        }))).report.unread.some(u => u.url === FEEDS[0].url));
+  }
+
+  /* ---------------------------------------------------------------- */
+  g('GENERIC PAGES: a bot check is not a reading');
+
+  {
+    // Runs against sources described in code: url -> response, or a page body.
+    const page = text => `<main><h1>${text}</h1><p>${'The text of this document. '.repeat(12)}</p></main>`;
+    const urls = [...citedUrls().keys()];
+    const [A, B, C] = urls.filter(u => !/federalregister\.gov|news\.ontario\.ca/.test(u));
+    const WALL = page('Checking your browser before access');
+    let n = 0;
+    const go = (root, sources = {}) => {
+      const base = fixtureFetch(fixtures(path.join(root, `fx${n++}`)));
+      return run({
+        root, state: path.join(root, 'watch', 'state.json'), delayMs: 0, checkRobots: false, runDate: '2026-08-27',
+        fetchImpl: async (url, opts = {}) => {
+          const s = sources[url];
+          if (s === undefined) return base(url, opts);
+          const e = typeof s === 'string' ? { body: s } : s;
+          const not = e.etag && (opts.headers || {})['if-none-match'] === e.etag;
+          return { status: not ? 304 : e.status || 200, text: async () => (not ? '' : e.body),
+                   headers: { get: k => (k.toLowerCase() === 'etag' ? e.etag || null : null) } };
+        }
+      });
+    };
+    const stored = (root, url) => loadState(path.join(root, 'watch', 'state.json')).sources[url] || {};
+    const has = (list, url) => list.some(x => x.url === url);
+
+    {
+      const root = tempRoot();
+      const good = { [A]: page('Document A'), [B]: page('Document B') };
+      const r1 = await go(root, good);
+      const h = stored(root, A).hash;
+      const r2 = await go(root, { [A]: WALL, [B]: WALL });
+      ok('good, generic, good: the generic run is not reported as moved', !r1.report.moved.length && !r2.report.moved.length);
+      ok('good, generic, good: the generic run is reported as unread', has(r2.report.unread, A) && has(r2.report.unread, B));
+      ok('the fingerprint of the last good reading is kept', stored(root, A).hash === h);
+      const r3 = await go(root, good);
+      ok('good, generic, good: the page coming back is not reported as moved', !r3.report.moved.length && !r3.raise);
+      ok('the reason is in words a person can use',
+         /the same page came back for 2 different addresses, probably a bot check/.test(r2.body));
+      ok('one generic page is one entry in the issue, naming its addresses',
+         r2.body.split('the same page came back').length === 2 && r2.body.includes(A) && r2.body.includes(B));
+      ok('it does not hold the issue open, because it is said again until it clears', !r2.sticky);
+      const r4 = await go(root, { ...good, [A]: page('Document A, as amended') });
+      ok('a genuine change is still reported as moved, and only that',
+         r4.report.moved.length === 1 && r4.report.moved[0].url === A);
+      ok('the length of the text is stored beside the fingerprint', stored(root, A).length > 200);
+    }
+
+    {
+      // C was served the wall alone once, so it is stored, and now says 304.
+      const root = tempRoot();
+      await go(root, { [B]: page('Document B') });
+      const h = stored(root, B).hash;
+      const wall = { body: WALL, etag: 'W/"wall"' };
+      await go(root, { [B]: page('Document B'), [C]: wall });
+      ok('a generic page at one address alone cannot be seen, and is stored', stored(root, C).etag === 'W/"wall"');
+      const r = await go(root, { [B]: WALL, [C]: wall });
+      ok('a page matching the stored fingerprint of a 304 makes both unread',
+         has(r.report.unread, B) && has(r.report.unread, C) && !has(r.report.moved, B));
+      ok('the side whose baseline was the generic page loses it, etag included',
+         !stored(root, C).hash && !stored(root, C).etag);
+      ok('the side with a good baseline keeps it', stored(root, B).hash === h);
+      const back = await go(root, { [B]: page('Document B'), [C]: page('Document C') });
+      ok('and neither is reported as moved when the real pages return', !back.report.moved.length);
+    }
+
+    {
+      const root = tempRoot();
+      await go(root);
+      const file = path.join(root, 'watch', 'state.json');
+      const s = JSON.parse(readFileSync(file, 'utf8'));
+      for (const u of [A, B]) s.sources[u] = { hash: 'f'.repeat(32), etag: 'W/"old"', lastRead: '2026-08-26' };
+      s.sources[C].hash = 'e'.repeat(32);
+      writeFileSync(file, JSON.stringify(s));
+      const r = await go(root);
+      ok('a stored fingerprint shared by two addresses is dropped', r.cleared.length === 2);
+      ok('the first good reading after that is a baseline, not a move',
+         !has(r.report.moved, A) && !has(r.report.moved, B) && stored(root, A).hash.length === 32 && !stored(root, A).etag);
+      ok('a stored fingerprint nobody shares is still compared', has(r.report.moved, C));
+      ok('the next run has nothing left to drop', (await go(root)).cleared.length === 0);
+    }
+
+    {
+      const root = tempRoot();
+      await go(root);
+      const h = stored(root, A).hash;
+      const r = await go(root, { [A]: { status: 202, body: page('One moment') } });
+      ok('a 2xx that is not 200 is unread, and keeps the last fingerprint',
+         has(r.report.unread, A) && /HTTP 202/.test(r.body) && !r.report.moved.length && stored(root, A).hash === h);
+    }
   }
 
   /* ---------------------------------------------------------------- */

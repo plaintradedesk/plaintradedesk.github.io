@@ -530,6 +530,11 @@ An issue from it has up to seven sections, and each is a pointer rather than a c
 - **Sources that could not be read.** A 403, a timeout, a refusal. These are reported as
   unread, never as unchanged, and no new hash is recorded, so the next run still compares
   against the last reading that actually succeeded.
+  The same goes for an answer that is not the page: a 2xx other than 200, or one page that
+  comes back for two or more cited addresses in the same run, which is a bot check or an empty
+  shell. Those are listed as one entry. A stored hash that several addresses share is dropped,
+  and the next good reading starts a fresh baseline without being called moved. A generic page
+  served to a single address is not caught by this.
 - **Sources that read fine but parsed to nothing.** The page answered, and the watcher got no
   items out of it at all. None of these sources can honestly be empty, so this means the page
   changed shape under the reader. It is not a quiet week, and it is not unread either.
@@ -602,7 +607,7 @@ src/
   assets/          one stylesheet and one script, both inlined at build time
 test/
   site.test.mjs    104 checks: the prototype's 34, plus offline, publication and the gates
-  watch.test.mjs   74 checks on the watcher, the boundary ones first
+  watch.test.mjs   checks on the watcher, the boundary ones first
   live-check.mjs   the checks that only mean anything against a site that is served
   fixtures/watch/  the pages and feeds the watcher checks run against, never the internet
 tools/

@@ -38,7 +38,7 @@ const DAYS = n => `${n} day${n === 1 ? '' : 's'}`;
  * @param {object} r
  * @param {Array}  r.newItems   { feed, name, title, link, date, records, proposal, issue }
  * @param {Array}  r.moved      { url, label, ids }
- * @param {Array}  r.unread     { what, url, reason }
+ * @param {Array}  r.unread     { what, url, reason, ids, group } entries sharing a group are said once
  * @param {Array}  r.emptyParse { what, url }
  * @param {Array}  r.thinParse  { what, url, count, usual, recent }
  * @param {Array}  r.quietFeeds { what, url, since, days, read }
@@ -132,7 +132,20 @@ export function composeBody(r) {
       + 'recorded for any of them, so the next run compares against the last '
       + 'reading that actually succeeded.');
     out.push('');
-    for (const u of unread) {
+    // One fault behind many addresses is one line, or it buries the rest.
+    const groups = new Map();
+    for (const u of unread.filter(x => x.group)) {
+      if (!groups.has(u.group)) groups.set(u.group, []);
+      groups.get(u.group).push(u);
+    }
+    for (const us of groups.values()) {
+      const hosts = [...new Set(us.map(u => new URL(u.url).host))].join(', ');
+      out.push(`- ${us.length} cited address${us.length === 1 ? '' : 'es'} on ${hosts}`);
+      out.push(`  ${us[0].reason}`);
+      out.push(`  Cited by: ${RECORDS([...new Set(us.flatMap(u => u.ids || []))])}`);
+      if (us.length <= 5) for (const u of us) out.push(`  - ${u.url}`);
+    }
+    for (const u of unread.filter(x => !x.group)) {
       out.push(`- ${u.url}`);
       out.push(`  ${u.what}${u.ids && u.ids.length ? ` · cited by ${RECORDS(u.ids)}` : ''}`);
       out.push(`  ${u.reason}`);
