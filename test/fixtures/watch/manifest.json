@@ -56,6 +56,14 @@
     "status": 200,
     "body": "csms-baseline.xml"
   },
+  "https://www.federalregister.gov/api/v1/documents/*": {
+    "status": 200,
+    "body": "fedreg-doc.json"
+  },
+  "https://api.news.ontario.ca/api/v1/releases/*": {
+    "status": 200,
+    "body": "ontario-release.json"
+  },
   "*": {
     "status": 200,
     "body": "source-page.html"

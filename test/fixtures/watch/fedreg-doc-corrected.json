@@ -1,0 +1,23 @@
+{
+  "document_number": "{{id}}",
+  "title": "Modifying the Scope of Products of Canada",
+  "type": "Presidential Document",
+  "subtype": "Proclamation",
+  "citation": "91 FR 58339",
+  "abstract": null,
+  "action": null,
+  "dates": null,
+  "publication_date": "2026-09-14",
+  "signing_date": "2026-09-08",
+  "effective_on": null,
+  "correction_of": null,
+  "corrections": [
+    "https://www.federalregister.gov/api/v1/documents/C1-2026-18839"
+  ],
+  "disposition_notes": null,
+  "executive_order_notes": null,
+  "page_views": {
+    "count": 4000,
+    "last_updated": "2026-12-23 09:00:00 -0500"
+  }
+}

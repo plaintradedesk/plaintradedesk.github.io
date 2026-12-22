@@ -535,6 +535,11 @@ An issue from it has up to seven sections, and each is a pointer rather than a c
   shell. Those are listed as one entry. A stored hash that several addresses share is dropped,
   and the next good reading starts a fresh baseline without being called moved. A generic page
   served to a single address is not caught by this.
+
+  Cited federalregister.gov documents and news.ontario.ca releases are read through those
+  publishers' APIs, because their pages do not serve the document to a program
+  (`watch/documents.mjs`). The issue still names the address the record cites. For a Federal
+  Register document the API also lists corrections to it, so a correction shows up as a move.
 - **Sources that read fine but parsed to nothing.** The page answered, and the watcher got no
   items out of it at all. None of these sources can honestly be empty, so this means the page
   changed shape under the reader. It is not a quiet week, and it is not unread either.
@@ -621,6 +626,7 @@ tools/
 watch/
   watch.mjs        the run: read the sources, compare against state, compose the issue
   net.mjs          a polite client: identified, serial, conditional, robots-respecting
+  documents.mjs    which cited sources are read through an API, and which fields count
   extract.mjs      main content out of a government page, and the feed parsers
   sources.mjs      what it reads, and what counts as related to which record
   report.mjs       the issue body, which names documents and never summarises them

@@ -36,6 +36,7 @@ import {
 } from '../watch/sources.mjs';
 import { composeBody, hasSomethingToSay, needsAPerson, NEEDS_A_PERSON } from '../watch/report.mjs';
 import { dateEvents } from '../watch/dates.mjs';
+import { documentSource } from '../watch/documents.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.join(here, '..');
@@ -142,8 +143,19 @@ function fixtures(dir, { feeds = {}, source = 'source-page.html', overrides = {}
     manifest[f.url] = { status: 200, body };
   }
   for (const [url, body] of Object.entries(ISSUE_BODY)) manifest[url] = { status: 200, body };
-  for (const url of citedUrls().keys()) manifest[url] = { status: 200, body: source };
-  for (const [url, entry] of Object.entries(overrides)) manifest[url] = entry;
+  // Two publishers are read through an API, so theirs is the address served.
+  const changed = source === 'source-page-changed.html';
+  for (const url of citedUrls().keys()) {
+    const doc = documentSource(url);
+    const body = !doc ? source
+      : doc.via === 'ontario-news-api' ? `ontario-release${changed ? '-changed' : ''}.json`
+        : `fedreg-doc${changed ? '-corrected' : ''}.json`;
+    manifest[doc ? doc.url : url] = { status: 200, body };
+  }
+  for (const [url, entry] of Object.entries(overrides)) {
+    const doc = documentSource(url);
+    manifest[doc ? doc.url : url] = entry;
+  }
   writeFileSync(path.join(dir, 'manifest.json'), JSON.stringify(manifest, null, 2));
   return dir;
 }
@@ -471,6 +483,70 @@ const runWith = (root, dir, extra = {}) => run({
       ok('a 2xx that is not 200 is unread, and keeps the last fingerprint',
          has(r.report.unread, A) && /HTTP 202/.test(r.body) && !r.report.moved.length && stored(root, A).hash === h);
     }
+  }
+
+  /* ---------------------------------------------------------------- */
+  g('DOCUMENTS: sources read through their publisher\'s API');
+
+  {
+    const cited = [...citedUrls().keys()];
+    const fr = cited.filter(u => u.includes('federalregister.gov'));
+    const on = cited.filter(u => u.includes('news.ontario.ca'));
+    ok('every cited Federal Register and Ontario address has an API reading',
+       fr.length > 0 && on.length > 0 && [...fr, ...on].every(u => documentSource(u)));
+    ok('both forms of Federal Register address give the document number',
+       documentSource('https://www.federalregister.gov/d/2026-14997').url.includes('/documents/2026-14997.json?')
+       && documentSource('https://www.federalregister.gov/documents/2026/09/14/2026-18839/modifying').url.includes('/documents/2026-18839.json?'));
+    ok('any other source is read where it is cited',
+       cited.filter(u => !fr.includes(u) && !on.includes(u)).every(u => documentSource(u) === null));
+
+    const F = fr[0];
+    const O = on[0];
+    const file = root => path.join(root, 'watch', 'state.json');
+    const serve = (root, name, overrides) => runWith(root, fixtures(path.join(root, name), { overrides }));
+
+    const root = tempRoot();
+    const asked = [];
+    const base = fixtureFetch(fixtures(path.join(root, 'fx')));
+    await run({ root, state: file(root), delayMs: 0, checkRobots: false, runDate: '2026-08-27',
+      fetchImpl: (u, o) => { asked.push(u); return base(u, o); } });
+    ok('the walled address itself is never requested', !asked.some(u => fr.includes(u) || on.includes(u)));
+    ok('state is kept under the address the record cites', Boolean(loadState(file(root)).sources[F].hash));
+
+    const views = JSON.parse(readFileSync(path.join(FIX, 'fedreg-doc.json'), 'utf8'));
+    views.page_views.count = 9999;
+    mkdirSync(path.join(root, 'fx2'), { recursive: true });
+    const same = await run({ root, state: file(root), delayMs: 0, checkRobots: false, runDate: '2026-08-27',
+      fetchImpl: async (u, o) => (u === documentSource(F).url
+        ? { status: 200, headers: { get: () => null },
+            text: async () => JSON.stringify(views).replace('{{id}}', documentSource(F).url.match(/documents\/([^.]+)\.json/)[1]) }
+        : base(u, o)) });
+    ok('an unchanged document with a new page-view count is not reported', !same.raise);
+
+    const fixed = await serve(root, 'fx3', { [F]: { status: 200, body: 'fedreg-doc-corrected.json' } });
+    ok('a correction to a cited document is reported as moved, and only that',
+       fixed.report.moved.length === 1 && fixed.report.moved[0].url === F);
+    ok('the issue shows the cited address, not the API',
+       fixed.body.includes(F) && !fixed.body.includes('/api/v1/'));
+
+    const root2 = tempRoot();
+    await serve(root2, 'fx', {});
+    const rel = await serve(root2, 'fx2', { [O]: { status: 200, body: 'ontario-release-changed.json' } });
+    ok('a changed Ontario release is reported as moved', rel.report.moved.length === 1 && rel.report.moved[0].url === O);
+    const wall = await serve(root2, 'fx3', { [F]: { status: 200, body: 'source-page.html' } });
+    ok('an answer that is not the document is unread, not moved',
+       wall.report.unread.length === 1 && wall.report.unread[0].url === F
+       && !wall.report.moved.some(m => m.url === F));
+    const down = await serve(root2, 'fx4', Object.fromEntries(fr.map(u => [u, { status: 503 }])));
+    ok('an API that is down is one entry in the issue, however many documents it holds',
+       down.report.unread.length === fr.length && down.body.split('HTTP 503').length === 2
+       && down.body.includes(`${fr.length} cited addresses on www.federalregister.gov`));
+
+    const s = JSON.parse(readFileSync(file(root2), 'utf8'));
+    s.sources[F] = { hash: 'a'.repeat(32), etag: 'W/"page"', lastRead: '2026-08-26' };
+    writeFileSync(file(root2), JSON.stringify(s));
+    const moved = await serve(root2, 'fx5', {});
+    ok('a fingerprint taken from the page is not compared with one from the API', !moved.report.moved.length);
   }
 
   /* ---------------------------------------------------------------- */

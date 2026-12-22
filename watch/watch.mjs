@@ -23,6 +23,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Client } from './net.mjs';
 import { contentHash, meaningfulText } from './extract.mjs';
+import { documentSource } from './documents.mjs';
 import { FEEDS, loadFactBase, isRelevant, relatedRecords } from './sources.mjs';
 import { composeBody, hasSomethingToSay, needsAPerson, summarise } from './report.mjs';
 import { dateEvents } from './dates.mjs';
@@ -167,7 +168,10 @@ export function fixtureFetch(dir) {
     // A "*" entry stands in for every URL the manifest does not name, so a
     // fixture set does not have to be rewritten each time a record gains or
     // loses a source. Without one, an unnamed URL is a 404.
-    const entry = manifest[url] || manifest['*'];
+    // A longer key ending in "*" stands in for the addresses it begins.
+    const prefix = Object.keys(manifest).filter(k => k.length > 1 && k.endsWith('*') && url.startsWith(k.slice(0, -1)))
+      .sort((a, b) => b.length - a.length)[0];
+    const entry = manifest[url] || manifest[prefix] || manifest['*'];
     if (!entry) return response(404, '', {});
     if (entry.status && !(entry.status >= 200 && entry.status < 300)) return response(entry.status, '', {});
     if (entry.error) { const e = new Error(entry.error); e.name = entry.errorName || 'Error'; throw e; }
@@ -175,9 +179,11 @@ export function fixtureFetch(dir) {
     // Honour a conditional request the way a well-configured server would.
     if (entry.etag && headers['if-none-match'] === entry.etag) return response(304, '', {});
     // {{url}} stands for the address asked for, so that one fixture page can be
-    // served for many sources without them all being the same document.
+    // served for many sources without them all being the same document, and
+    // {{id}} for the document number at the end of an API address.
     const body = entry.body === undefined ? ''
-      : readFileSync(path.join(dir, entry.body), 'utf8').replaceAll('{{url}}', url);
+      : readFileSync(path.join(dir, entry.body), 'utf8').replaceAll('{{url}}', url)
+        .replaceAll('{{id}}', new URL(url).pathname.split('/').pop().replace(/\.json$/, ''));
     return response(entry.status || 200, body, { etag: entry.etag, 'last-modified': entry.lastModified });
   };
 }
@@ -497,21 +503,34 @@ export async function run(opts = {}) {
   const { sources: known, cleared } = dropSharedBaselines(state.sources);
   const readings = [];
   for (const [url, { label, ids }] of factBase.citedBy) {
-    const prev = known[url] || {};
-    const res = await client.get(url, prev);
-    const reading = { url, label, ids, prev, kind: res.kind, reason: res.reason };
+    const doc = documentSource(url);
+    const via = doc ? doc.via : undefined;
+    // A fingerprint taken from the page says nothing about one taken from the
+    // API, so a change in how a source is read starts a fresh baseline.
+    const prev = known[url] && known[url].via === via ? known[url] : {};
+    const res = await client.get(doc ? doc.url : url, prev);
+    const reading = { url, label, ids, prev, via, kind: res.kind, reason: res.reason };
     if (res.kind === 'ok' && res.status !== 200) {
       // 202 and its neighbours are how some hosts serve a holding page.
       reading.kind = 'unread';
       reading.reason = `HTTP ${res.status}, an answer that is not the page itself`;
+    } else if (res.kind === 'ok' && doc && doc.text(res.body) === null) {
+      reading.kind = 'unread';
+      reading.reason = 'the answer was not the document asked for';
     } else if (res.kind === 'ok') {
-      const text = meaningfulText(res.body);
+      const content = doc ? doc.text(res.body) : res.body;
+      const text = meaningfulText(content);
       Object.assign(reading, {
-        hash: contentHash(res.body), length: text.length, opening: text.slice(0, 80),
+        hash: contentHash(content), length: text.length, opening: text.slice(0, 80),
         etag: res.etag, lastModified: res.lastModified
       });
     } else if (res.kind === 'unchanged') {
       reading.hash = prev.hash;
+    }
+    if (doc && reading.kind === 'unread') {
+      // An API that is down is down for all its documents: one line, not 23.
+      reading.reason = `read through ${doc.name}: ${reading.reason}`;
+      reading.group = `${via} ${reading.reason}`;
     }
     readings.push(reading);
   }
@@ -528,7 +547,7 @@ export async function run(opts = {}) {
       next.sources[url] = r.generic && prev.hash === r.hash ? {} : prev;
       unread.push({
         what: label || 'cited source', url, reason: r.reason, ids,
-        ...(r.generic ? { group: r.hash } : {})
+        ...(r.generic ? { group: r.hash } : r.group ? { group: r.group } : {})
       });
       continue;
     }
@@ -537,6 +556,7 @@ export async function run(opts = {}) {
     if (prev.hash && prev.hash !== r.hash) moved.push({ url, label, ids });
     next.sources[url] = {
       hash: r.hash,
+      via: r.via,
       // Stored for the quarterly review. No rule reads it yet: a threshold for
       // "far shorter than last time" needs real readings to be set from.
       length: r.length,

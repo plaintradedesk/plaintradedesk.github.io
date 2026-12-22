@@ -1,0 +1,12 @@
+{
+  "data": {
+    "cache": "2026-12-23 08:00:00",
+    "id": {{id}},
+    "content_title": "Release {{id}}",
+    "content_subtitle": null,
+    "content_lead": "<p>Ontario announced investments of $8.7 billion.</p>",
+    "content_body": "<p>The program is open.</p>",
+    "quickfacts": null,
+    "release_date_time": "2026-10-21 14:30:00"
+  }
+}
