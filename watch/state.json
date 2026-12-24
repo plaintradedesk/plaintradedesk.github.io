@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": "2026-12-23",
+  "lastRun": "2026-12-24",
   "feeds": {
     "gazette2": {
       "seen": [
@@ -823,9 +823,9 @@
         235,
         235
       ],
-      "lastRead": "2026-12-23",
+      "lastRead": "2026-12-24",
       "watchedSince": "2026-10-16",
-      "lastRelevant": "2026-12-23"
+      "lastRelevant": "2026-12-24"
     },
     "finance": {
       "seen": [
@@ -856,9 +856,9 @@
         25
       ],
       "etag": "W/\"3bbe-EWP4lyTxs/hWct4yEZnximFntVo\"",
-      "lastRead": "2026-12-23",
+      "lastRead": "2026-12-24",
       "watchedSince": "2026-10-16",
-      "lastRelevant": "2026-12-23"
+      "lastRelevant": "2026-12-24"
     },
     "pmo": {
       "seen": [
@@ -877,9 +877,10 @@
         10,
         10
       ],
-      "lastRead": "2026-12-23",
+      "lastRead": "2026-12-24",
       "watchedSince": "2026-10-16",
-      "lastRelevant": "2026-11-26"
+      "lastRelevant": "2026-11-26",
+      "quietReported": "2026-12-24"
     },
     "fedreg": {
       "seen": [
@@ -909,9 +910,9 @@
         40,
         40
       ],
-      "lastRead": "2026-12-23",
+      "lastRead": "2026-12-24",
       "watchedSince": "2026-10-16",
-      "lastRelevant": "2026-12-23"
+      "lastRelevant": "2026-12-24"
     },
     "fedregpres": {
       "seen": [
@@ -942,9 +943,9 @@
         20,
         20
       ],
-      "lastRead": "2026-12-23",
+      "lastRead": "2026-12-24",
       "watchedSince": "2026-10-16",
-      "lastRelevant": "2026-12-23"
+      "lastRelevant": "2026-12-24"
     },
     "csms": {
       "seen": [
@@ -972,7 +973,7 @@
       "hash": "b8b4c933694bbcec8ed24bc1f4a181f4",
       "length": 6871,
       "etag": "W/\"c6022af73a68ff34c7157e445bcb3060\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.whitecase.com/insight-alert/trump-administration-imposes-50-tariffs-certain-canadian-products-first-use-section": {
       "hash": "1bf5f3270f1ad6779405dd279b5a3178",
@@ -983,26 +984,26 @@
     "https://www.ghy.com/trade-compliance/us-imposes-50-section-338-tariffs-on-canadian-imports-dairy-alcoholic-beverages-and-motor-vehicles/": {
       "hash": "59de094f5c08f8a3dc1ceefb839a58ee",
       "length": 22777,
-      "lastModified": "Wed, 23 Dec 2026 19:53:15 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 07:11:28 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/documents/2026/09/14/2026-18839/modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset": {
       "hash": "99827d2638d2b41d5e1777f22021f06c",
       "via": "federalregister-api",
       "length": 462,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/documents/2026/09/14/2026-18838/modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset": {
       "hash": "dd7bb6b1514516dadb1ca30f98b173d1",
       "via": "federalregister-api",
       "length": 467,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/bulletins/gd/USDHSCBP-429db0c": {
       "hash": "540e819f84790772383701c97353e0b1",
       "length": 7340,
       "etag": "W/\"7b21fe291c51ef5f0a5ad0fa3f95170e\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/attachments/USDHSCBP/2026/08/21/file_attachments/3754630/Section%20338%20Canada%20HTS%20LIST%20Final.pdf": {
       "hash": "5924e93e2f2091631ace13dea3fcb14a",
@@ -1013,7 +1014,7 @@
     "https://www.whitehouse.gov/presidential-actions/2026/10/further-modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset-canadian-discrimination-against-the-commerce-of-the-united-states-with-respect-to-motor-vehicles/": {
       "hash": "f4b5afaf699d51bc83a43b0a0a6a202e",
       "length": 10029,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.whitehouse.gov/wp-content/uploads/2026/10/2026ModifyingAuto338.prc_.AnnexI-3.pdf": {
       "hash": "db863372a012d7bcd8a9809856784b74",
@@ -1031,13 +1032,13 @@
       "hash": "c4ccc821e32c159e7bac02168c9e8489",
       "via": "federalregister-api",
       "length": 470,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/bulletins/gd/USDHSCBP-430e931": {
       "hash": "e1c1a73183be3dbcd5dea49fb09634a1",
       "length": 8094,
       "etag": "W/\"efccac87060fbae91c44fba391c004db\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/attachments/USDHSCBP/2026/10/29/file_attachments/3836209/Section%20338%20Canada%20Modified%20HTS%20LIST%2010.25.2026.pdf": {
       "hash": "e5eea055d7c0b125980b74d3fb6c26c0",
@@ -1061,139 +1062,139 @@
       "hash": "5b081edbe248d967dcb92d5f18469d0d",
       "via": "federalregister-api",
       "length": 406,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-14991": {
       "hash": "6e20d36f58c6b2821312fdef5b275f90",
       "via": "federalregister-api",
       "length": 411,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-14992": {
       "hash": "5486d8b8a57b506c8ac34c662ee44674",
       "via": "federalregister-api",
       "length": 397,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://hts.usitc.gov/reststop/file?release=currentRelease&filename=Chapter%2099": {
       "hash": "3d97b1f7afab5efeb228428881f8ee66",
       "length": 6799875,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/documents/2026/09/14/2026-18837/excluding-certain-canadian-products-from-importation-into-the-united-states-in-response-to-continued": {
       "hash": "b115f7d70593dd8a801d29709fa3f997",
       "via": "federalregister-api",
       "length": 461,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/documents/2026/09/14/2026-18836/excluding-certain-canadian-products-from-importation-into-the-united-states-in-response-to-continued": {
       "hash": "abecc59614ecaa3d19089c26232c37cd",
       "via": "federalregister-api",
       "length": 452,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/documents/2026/09/14/2026-18835/excluding-certain-canadian-products-from-importation-into-the-united-states-in-response-to-continued": {
       "hash": "f20b314c66de56e221961b0a6627628b",
       "via": "federalregister-api",
       "length": 466,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/bulletins/gd/USDHSCBP-42ce49a": {
       "hash": "9471348abed9c11f98f568e9b978f0a9",
       "length": 5163,
       "etag": "W/\"1b979a0c2881d7399e20a56c61e51748\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-06960": {
       "hash": "bdbadfc64b595a96a05d22aae6da8507",
       "via": "federalregister-api",
       "length": 372,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-11314": {
       "hash": "7b3d73b6d43e688d756d58d7be7554f6",
       "via": "federalregister-api",
       "length": 375,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-20938": {
       "hash": "0b1513f95fbc3ba4e328aca11fc57951",
       "via": "federalregister-api",
       "length": 982,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2025-19639": {
       "hash": "a03567dc780ba8513707c707bdd2d4da",
       "via": "federalregister-api",
       "length": 397,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-07987": {
       "hash": "5d0c6e05b26a86febcfa671f129d6409",
       "via": "federalregister-api",
       "length": 1633,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-14990": {
       "hash": "5f9924c7fbe134b43ae6b1ea9802e35e",
       "via": "federalregister-api",
       "length": 361,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4117593": {
       "hash": "8da50a624ec314300033aae7f1a9b684",
       "length": 14192,
       "etag": "W/\"25d003676198db80f9d9b7899373c261\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/4160fe7": {
       "hash": "f61aaa9c9a7654ffd6f69e3ebdb66d10",
       "length": 3965,
       "etag": "W/\"b8adb035595ba2be05616fab2566e43e\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/41aa83d": {
       "hash": "ccf89232181956160160c32a8dd7dacb",
       "length": 19128,
       "etag": "W/\"32b12f0a70f7ffdc9a39d11c7d35063f\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbp.gov/trade/programs-administration/trade-remedies": {
       "hash": "f5a7a9e50ba63c2780e334ed4bb8a556",
       "length": 41570,
-      "etag": "\"1798066607\"",
-      "lastModified": "Wed, 23 Dec 2026 22:56:47 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798123409\"",
+      "lastModified": "Thu, 24 Dec 2026 14:43:29 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-22049": {
       "hash": "c2e95541f6402bcbccbdb4d9d45fe2a3",
       "via": "federalregister-api",
       "length": 361,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2025-02406": {
       "hash": "f85df142d6dd1cdcc9c63e065fff8863",
       "via": "federalregister-api",
       "length": 1286,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2025-02478": {
       "hash": "080f5429d34da0792e5c4176c5a110ff",
       "via": "federalregister-api",
       "length": 539,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2025-03990": {
       "hash": "e721ad296e1254205e61f6bd2c5dc5db",
       "via": "federalregister-api",
       "length": 525,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2025-14999": {
       "hash": "f45e7314d6a6190deccea58d3c2d4713",
       "via": "federalregister-api",
       "length": 475,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.supremecourt.gov/opinions/25pdf/24-1287_4gcj.pdf": {
       "hash": "9fcee70f60d58adfcafed438e6a633c9",
@@ -1205,81 +1206,81 @@
       "hash": "5644305fc58c3ca86a4e9161f5a49013",
       "via": "federalregister-api",
       "length": 944,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/40b11c9": {
       "hash": "d4d5cdce92c68f90ab67caa43a817033",
       "length": 3843,
       "etag": "W/\"449edabaee6e0375099ddd40e1e639ca\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds": {
       "hash": "44014f3302d5cc995360a25818e742e9",
       "length": 38647,
-      "etag": "\"1798068944\"",
-      "lastModified": "Wed, 23 Dec 2026 23:35:44 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798123469\"",
+      "lastModified": "Thu, 24 Dec 2026 14:44:29 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f": {
       "hash": "256473be1d0dc6f63ed14f24d73e9c90",
       "length": 12394,
       "etag": "W/\"867ece9ab074636dfb238533184670e2\"",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbp.gov/trade/automated/ace-portal-and-ach-refunds-faqs": {
       "hash": "102cf1035e9dd8082fab83234dd02ec8",
       "length": 10564,
-      "etag": "\"1798066408\"",
-      "lastModified": "Wed, 23 Dec 2026 22:53:28 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798121978\"",
+      "lastModified": "Thu, 24 Dec 2026 14:19:38 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-03824": {
       "hash": "f9c8adfa2da32be58e0677679acfd0f3",
       "via": "federalregister-api",
       "length": 364,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.federalregister.gov/d/2026-19336": {
       "hash": "3a08a49f6885f6caedafd976eb292a61",
       "via": "federalregister-api",
       "length": 318,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.pm.gc.ca/en/news/speeches/2026/08/22/prime-minister-carney-delivers-remarks-canada-us-trade-negotiations": {
       "hash": "b4934cc0408f65c1cc0ab448fe1e577b",
       "length": 16034,
-      "etag": "\"1798009841\"",
-      "lastModified": "Wed, 23 Dec 2026 07:10:41 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798096749\"",
+      "lastModified": "Thu, 24 Dec 2026 07:19:09 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.pm.gc.ca/en/news/statements/2026/08/21/statement-prime-minister-carney-canada-us-trade-negotiations": {
       "hash": "5ab30825388462cae7b6493df48baf2e",
       "length": 3607,
-      "etag": "\"1798010873\"",
-      "lastModified": "Wed, 23 Dec 2026 07:27:53 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798097614\"",
+      "lastModified": "Thu, 24 Dec 2026 07:33:34 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/news/2026/08/list-of-products-from-the-united-states-subject-to-counter-tariffs-effective-september-8-2026.html": {
       "hash": "5a937941aa9a17402dc51ff3a46278b1",
       "length": 143791,
-      "lastModified": "Wed, 23 Dec 2026 21:15:54 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 12:13:05 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html": {
       "hash": "4b35924ec092ac8a62e7eec6f9f42063",
       "length": 20388,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-09-23/html/sor-dors186-eng.html": {
       "hash": "e875210ed9d84ad118880d2cac2efbcc",
       "length": 28567,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs/complete-list-us-products-subject-to-counter-tariffs.html": {
       "hash": "3dee5e04d017c9353e9fbc2fb51f5554",
       "length": 786968,
-      "lastModified": "Wed, 23 Dec 2026 21:02:28 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 13:10:46 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-122/FullText.html": {
       "hash": "c7fe8b12ec2cb1e457122b7ee72732d9",
@@ -1288,69 +1289,68 @@
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-19-eng.html": {
       "hash": "e48c89e38f0bbe2a0fc954f207f0d24a",
       "length": 32971,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors235-eng.html": {
       "hash": "cc6ff51e84d4f2fbdfe0f62d51cad130",
       "length": 28171,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html": {
       "hash": "42f1833a008595d750f7a0ca168be5dc",
       "length": 6474,
-      "lastModified": "Wed, 23 Dec 2026 22:54:18 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 12:35:08 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-goods-us/consolidated-list-remission-on-us-surtaxes.html": {
       "hash": "a87f72fd848a4823550e5c2491606292",
       "length": 3654,
-      "lastModified": "Wed, 23 Dec 2026 23:44:30 GMT",
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-26-eng.html": {
       "hash": "49c45117917078cc6e478017d3f0a9dc",
       "length": 10441,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/government-of-canada-announces-a-new-1-billion-business-development-bank-of-canada-program-and-500-million-in-additional-funding-for-the-regional-t.html": {
       "hash": "3b58c01da596f3345541432f88f758cd",
       "length": 11215,
-      "lastModified": "Wed, 23 Dec 2026 22:35:35 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 14:07:13 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/news/2026/08/support-for-canadian-workers-and-businesses-affected-by-us-tariffs.html": {
       "hash": "677ad9b44002b69250e4d5b79c94b741",
       "length": 5502,
-      "lastModified": "Wed, 23 Dec 2026 23:31:33 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 13:06:08 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.bdc.ca/en/financing/pivot-grow-loan": {
       "hash": "4910cc386f08af2390fe239c9a1acb45",
       "length": 9664,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html": {
       "hash": "610a3fb3dea9f4787d42901a25c7503e",
       "length": 3362,
-      "lastModified": "Wed, 23 Dec 2026 21:29:53 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 13:00:52 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-04-08/html/sor-dors64-eng.html": {
       "hash": "01e4eaca86875a9dca226abd5b6bee43",
       "length": 47176,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-10-07/html/sor-dors203-eng.html": {
       "hash": "8a770ddeb9593d636e0fe467e92fcb24",
       "length": 53430,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://feddev-ontario.canada.ca/en/funding-southern-ontario/regional-tariff-response-initiative-southern-ontario": {
       "hash": "2ea8c6453b18678a0ea220fac0a3e74f",
       "length": 4778,
-      "etag": "W/\"1798069486\"",
-      "lastModified": "Wed, 23 Dec 2026 23:44:46 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "W/\"1798123851\"",
+      "lastModified": "Thu, 24 Dec 2026 14:50:51 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://agriculture.canada.ca/en/department/initiatives/national-food-security-strategy": {
       "hash": "d95d1ac35e6ba7109d663e635b204c96",
@@ -1361,18 +1361,18 @@
     "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/09/eligible-businesses-and-organizations-in-southern-ontario-can-now-apply-for-support-through-the-enhanced-regional-tariff-response-initiative.html": {
       "hash": "63db8571814fa5e989ed2a110a733dfc",
       "length": 5222,
-      "lastModified": "Wed, 23 Dec 2026 23:44:51 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 14:50:57 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://ceefc-cfuec.ca/letl-factsheet/": {
       "hash": "7fd708caf438b2f905a9ced4ab978cdd",
       "length": 7203,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://ceefc-cfuec.ca/august-25-announcement/": {
       "hash": "7337fceb9dd340169bd7e091f9358809",
       "length": 2787,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://budget.canada.ca/2026/report-rapport/chap2-en.html": {
       "hash": "c20cb8b8621b54843f6c0d99e5ca8b49",
@@ -1389,53 +1389,53 @@
     "https://www.canada.ca/en/employment-social-development/programs/training-agreements/workforce-tariff-response.html": {
       "hash": "53d27476bef8d0230b5c040ab60e7619",
       "length": 5391,
-      "lastModified": "Wed, 23 Dec 2026 20:46:10 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 14:51:07 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.bdc.ca/en/solutions/forestry-support-program": {
       "hash": "27aebc8fd3cafc7580e7fbb2b9b48af7",
       "length": 7962,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.bdc.ca/en/solutions/forestry-support-program/liquidity-support": {
       "hash": "f3c99c158ec1fb059dce65b2f6ddb8af",
       "length": 7749,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.bdc.ca/en/solutions/forestry-support-program/transformation-support": {
       "hash": "6d130684348b5e7c306183277ef4e42c",
       "length": 7107,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.pm.gc.ca/en/news/news-releases/2026/10/21/prime-minister-carney-and-premier-ford-launch-new-action-plan-protect": {
       "hash": "1e4a490789b1e766802489288f9442b3",
       "length": 8501,
-      "etag": "\"1798009639\"",
-      "lastModified": "Wed, 23 Dec 2026 07:07:19 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798096531\"",
+      "lastModified": "Thu, 24 Dec 2026 07:15:31 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/prime-minister-carney-and-premier-ford-launch-new-action-plan-to-protect-workers-from-tariffs-and-strengthen-ontario-industries.html": {
       "hash": "376c52f7767b2b23252350c448460ff0",
       "length": 6338,
-      "lastModified": "Wed, 23 Dec 2026 20:58:42 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 02:31:16 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://news.ontario.ca/en/release/1008173": {
       "hash": "4dddccd209af86c80b6877af7b787d8b",
       "via": "ontario-news-api",
       "length": 8548,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://news.ontario.ca/en/release/1008172": {
       "hash": "579a73a1f73e30c1b884e5eb0c1523f1",
       "via": "ontario-news-api",
       "length": 5718,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-11-eng.html": {
       "hash": "49225d61f16b34402b11dbebb8b5d9fb",
       "length": 22181,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-95/page-1.html": {
       "hash": "6ea628e40c2c16186b4e3fd16178173b",
@@ -1444,99 +1444,99 @@
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-07-eng.html": {
       "hash": "2c22182ab99dc831f60d27309a450fc1",
       "length": 20707,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/news/2026/08/canada-announces-targeted-countermeasures-and-substantive-support-for-workers-and-businesses-in-response-to-us-tariffs.html": {
       "hash": "e650e547d9b2a3a6b68846b31f41f356",
       "length": 9375,
-      "lastModified": "Wed, 23 Dec 2026 21:23:17 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 01:17:06 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://orders-in-council.canada.ca/attachment.php?attach=49480&lang=en&pc-number=2026-1269": {
       "hash": "c83f057283cb9c637cde2fb013d6ecd3",
       "length": 6691,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn25-28-eng.html": {
       "hash": "37fdd8e35003453813dccc7d0ac092ee",
       "length": 21851,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-17-eng.html": {
       "hash": "42ad792bd358e3428d405879ee43f42e",
       "length": 21749,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/news/2026/07/canada-imposes-provisional-safeguard-tariff-on-imports-of-wood-cabinets-and-vanities-to-protect-canadian-manufacturers-and-workers.html": {
       "hash": "3a085067dd885a41846aabb5f6b04c52",
       "length": 4358,
-      "lastModified": "Wed, 23 Dec 2026 23:45:26 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 14:51:31 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.citt-tcce.gc.ca/en/safeguard-inquiries/safeguard-public-hearings": {
       "hash": "f1206f9152f2a2f1f5085f207756f479",
       "length": 964,
-      "etag": "\"1798069527\"",
-      "lastModified": "Wed, 23 Dec 2026 23:45:27 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798123893\"",
+      "lastModified": "Thu, 24 Dec 2026 14:51:33 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.citt-tcce.gc.ca/en/safeguard-inquiries/active-safeguard-inquiries": {
       "hash": "cd87fcdcb1ab7e7068db1cc1dfa62a08",
       "length": 360,
-      "etag": "\"1798069529\"",
-      "lastModified": "Wed, 23 Dec 2026 23:45:29 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798123894\"",
+      "lastModified": "Thu, 24 Dec 2026 14:51:34 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors238-eng.html": {
-      "hash": "3e034a112f33f47ea6429663fa75af3b",
+      "hash": "45de38be8f3c6885b972a5f92da99232",
       "length": 31585,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-07-01/html/sor-dors135-eng.html": {
       "hash": "5d0cae567fcc77f23ab50d3285a3155f",
       "length": 20314,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors239-eng.html": {
       "hash": "b7765124d7146b3bbda5478eafbd5375",
       "length": 1965,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors240-eng.html": {
       "hash": "cd1cf80a2fd7b373b92d18b9439ccd81",
       "length": 3221,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors237-eng.html": {
       "hash": "dcdfa2039dbf1d6846bc1d27663b0842",
       "length": 2999,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-30-eng.html": {
       "hash": "4f22c03b8bda04b6be536f00f73c2416",
       "length": 29174,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-14-eng.html": {
       "hash": "9bff8830bde0e5142b8595660c1a64e7",
       "length": 19898,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.international.gc.ca/trade-commerce/controls-controles/notices-avis/1171.aspx?lang=eng": {
       "hash": "ff89608249392e44f92a30d8d30f210b",
       "length": 14551,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/department-finance/news/2026/11/canada-moves-forward-with-final-safeguard-measure-on-canned-vegetables-imports-to-protect-canadian-producers.html": {
       "hash": "f6feacca249d6042df6d42888374bef8",
       "length": 4894,
-      "lastModified": "Wed, 23 Dec 2026 22:41:06 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 14:33:05 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://orders-in-council.canada.ca/attachment.php?attach=49298&lang=en&pc-number=2026-1093": {
       "hash": "cc2b5d504e9f5b24209788aa6c9e37c9",
       "length": 1838,
-      "lastRead": "2026-12-23"
+      "lastRead": "2026-12-24"
     },
     "https://www.americanrhetoric.com/speeches/markcarney-canada-us-failed-trade-deal.htm": {
       "hash": "1bfdc6308f0300b59a86f8760f572747",
@@ -1546,36 +1546,36 @@
     "https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump": {
       "hash": "c3b5deb7b4af3a0fe6c8113cb8e5addf",
       "length": 780,
-      "etag": "\"1798011036\"",
-      "lastModified": "Wed, 23 Dec 2026 07:30:36 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798100719\"",
+      "lastModified": "Thu, 24 Dec 2026 08:25:19 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.pm.gc.ca/en/news/speeches/2026/10/21/prime-minister-carney-and-premier-ford-launch-new-action-plan-protect": {
       "hash": "32476fc45ab84d100a6b5a42f15182aa",
       "length": 11033,
-      "etag": "\"1798009708\"",
-      "lastModified": "Wed, 23 Dec 2026 07:08:28 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798101893\"",
+      "lastModified": "Thu, 24 Dec 2026 08:44:53 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.canada.ca/en/global-affairs/news/2026/10/minister-leblanc-chairs-meeting-of-advisory-committee-on-canada-us-economic-relations-to-discuss-current-trade-situation-and-opportunities.html": {
       "hash": "9b147f50b6e34b091f0e76f8e8e5cbdf",
       "length": 2754,
-      "lastModified": "Wed, 23 Dec 2026 22:03:39 GMT",
-      "lastRead": "2026-12-23"
+      "lastModified": "Thu, 24 Dec 2026 14:51:58 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.pm.gc.ca/en/news/readouts/2026/11/18/prime-minister-carney-meets-president-united-states-donald-j-trump": {
       "hash": "f6b3e0a702aa23c5b854ca1a8ccc18b6",
       "length": 592,
-      "etag": "\"1798009704\"",
-      "lastModified": "Wed, 23 Dec 2026 07:08:24 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798096331\"",
+      "lastModified": "Thu, 24 Dec 2026 07:12:11 GMT",
+      "lastRead": "2026-12-24"
     },
     "https://www.pm.gc.ca/en/news/readouts/2026/11/17/prime-minister-carney-meets-president-mexico-claudia-sheinbaum": {
       "hash": "ca6a6b46a0d1d1de543cbdf714520615",
       "length": 2708,
-      "etag": "\"1798010994\"",
-      "lastModified": "Wed, 23 Dec 2026 07:29:54 GMT",
-      "lastRead": "2026-12-23"
+      "etag": "\"1798097338\"",
+      "lastModified": "Thu, 24 Dec 2026 07:28:58 GMT",
+      "lastRead": "2026-12-24"
     }
   },
   "dates": {
