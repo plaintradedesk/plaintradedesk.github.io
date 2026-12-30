@@ -4,6 +4,8 @@
   "feeds": {
     "gazette2": {
       "seen": [
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-30/html/index-eng.html",
+        "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-16/html/index-eng.html",
         "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-07-x2/html/sor-dor242-eng.html",
         "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/index-eng.html",
         "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/index-eng.html",
@@ -245,18 +247,18 @@
         "https://gazette.gc.ca/rp-pr/p2/2019/2019-12-11/html/index-eng.html"
       ],
       "counts": [
+        241,
         239,
         238,
         237,
         236,
         235,
         234,
-        233,
-        232
+        233
       ],
-      "etag": "\"2adf4-661d334ddd5f3\"",
-      "lastModified": "Fri, 04 Dec 2026 18:40:13 GMT",
-      "lastRead": "2026-12-07",
+      "etag": "\"2b3ab-6633d17a35940\"",
+      "lastModified": "Tue, 22 Dec 2026 18:25:01 GMT",
+      "lastRead": "2026-12-30",
       "watchedSince": "2026-10-21"
     },
     "gazette1": {
@@ -963,7 +965,7 @@
         25,
         25
       ],
-      "etag": "W/\"6d74b2575f3703a02f5c2a3c6bf31393\"",
+      "etag": "W/\"3c5963b7d42f4cd8b2d6b1e4803869d9\"",
       "lastRead": "2026-12-30",
       "watchedSince": "2026-11-01",
       "lastRelevant": "2026-11-03",
@@ -986,7 +988,7 @@
     "https://www.ghy.com/trade-compliance/us-imposes-50-section-338-tariffs-on-canadian-imports-dairy-alcoholic-beverages-and-motor-vehicles/": {
       "hash": "59de094f5c08f8a3dc1ceefb839a58ee",
       "length": 22777,
-      "lastModified": "Tue, 29 Dec 2026 20:41:49 GMT",
+      "lastModified": "Wed, 30 Dec 2026 06:51:26 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.federalregister.gov/documents/2026/09/14/2026-18839/modifying-the-scope-of-products-of-canada-subject-to-the-additional-duties-imposed-to-offset": {
@@ -1164,8 +1166,8 @@
     "https://www.cbp.gov/trade/programs-administration/trade-remedies": {
       "hash": "f5a7a9e50ba63c2780e334ed4bb8a556",
       "length": 41570,
-      "etag": "\"1798589240\"",
-      "lastModified": "Wed, 30 Dec 2026 00:07:20 GMT",
+      "etag": "\"1798642819\"",
+      "lastModified": "Wed, 30 Dec 2026 15:00:19 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.federalregister.gov/d/2026-22049": {
@@ -1219,8 +1221,8 @@
     "https://www.cbp.gov/trade/programs-administration/trade-remedies/ieepa-duty-refunds": {
       "hash": "44014f3302d5cc995360a25818e742e9",
       "length": 38647,
-      "etag": "\"1798587522\"",
-      "lastModified": "Tue, 29 Dec 2026 23:38:42 GMT",
+      "etag": "\"1798639701\"",
+      "lastModified": "Wed, 30 Dec 2026 14:08:21 GMT",
       "lastRead": "2026-12-30"
     },
     "https://content.govdelivery.com/accounts/USDHSCBP/bulletins/412cc7f": {
@@ -1232,8 +1234,8 @@
     "https://www.cbp.gov/trade/automated/ace-portal-and-ach-refunds-faqs": {
       "hash": "102cf1035e9dd8082fab83234dd02ec8",
       "length": 10564,
-      "etag": "\"1798590972\"",
-      "lastModified": "Wed, 30 Dec 2026 00:36:12 GMT",
+      "etag": "\"1798642969\"",
+      "lastModified": "Wed, 30 Dec 2026 15:02:49 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.federalregister.gov/d/2026-03824": {
@@ -1251,21 +1253,21 @@
     "https://www.pm.gc.ca/en/news/speeches/2026/08/22/prime-minister-carney-delivers-remarks-canada-us-trade-negotiations": {
       "hash": "b4934cc0408f65c1cc0ab448fe1e577b",
       "length": 16034,
-      "etag": "\"1798528330\"",
-      "lastModified": "Tue, 29 Dec 2026 07:12:10 GMT",
-      "lastRead": "2026-12-29"
+      "etag": "\"1798614463\"",
+      "lastModified": "Wed, 30 Dec 2026 07:07:43 GMT",
+      "lastRead": "2026-12-30"
     },
     "https://www.pm.gc.ca/en/news/statements/2026/08/21/statement-prime-minister-carney-canada-us-trade-negotiations": {
       "hash": "5ab30825388462cae7b6493df48baf2e",
       "length": 3607,
-      "etag": "\"1798528040\"",
-      "lastModified": "Tue, 29 Dec 2026 07:07:20 GMT",
-      "lastRead": "2026-12-29"
+      "etag": "\"1798616141\"",
+      "lastModified": "Wed, 30 Dec 2026 07:35:41 GMT",
+      "lastRead": "2026-12-30"
     },
     "https://www.canada.ca/en/department-finance/news/2026/08/list-of-products-from-the-united-states-subject-to-counter-tariffs-effective-september-8-2026.html": {
       "hash": "5a937941aa9a17402dc51ff3a46278b1",
       "length": 143791,
-      "lastModified": "Tue, 29 Dec 2026 21:19:26 GMT",
+      "lastModified": "Wed, 30 Dec 2026 13:15:37 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-23-eng.html": {
@@ -1281,7 +1283,7 @@
     "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-response-us-tariffs/complete-list-us-products-subject-to-counter-tariffs.html": {
       "hash": "3dee5e04d017c9353e9fbc2fb51f5554",
       "length": 786968,
-      "lastModified": "Tue, 29 Dec 2026 22:00:56 GMT",
+      "lastModified": "Wed, 30 Dec 2026 01:31:56 GMT",
       "lastRead": "2026-12-30"
     },
     "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2025-122/FullText.html": {
@@ -1301,13 +1303,13 @@
     "https://www.canada.ca/en/department-finance/news/2026/11/canada-modifies-tariff-relief-measures-to-better-support-workers-and-businesses.html": {
       "hash": "42f1833a008595d750f7a0ca168be5dc",
       "length": 6474,
-      "lastModified": "Tue, 29 Dec 2026 21:40:16 GMT",
+      "lastModified": "Wed, 30 Dec 2026 15:05:30 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.canada.ca/en/department-finance/programs/international-trade-finance-policy/canadas-tariff-responses/tariff-relief-canadian-importing-goods-us/consolidated-list-remission-on-us-surtaxes.html": {
       "hash": "a87f72fd848a4823550e5c2491606292",
       "length": 3654,
-      "lastModified": "Tue, 29 Dec 2026 22:07:53 GMT",
+      "lastModified": "Wed, 30 Dec 2026 03:51:29 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.cbsa-asfc.gc.ca/publications/cn-ad/cn26-26-eng.html": {
@@ -1318,13 +1320,13 @@
     "https://www.canada.ca/en/innovation-science-economic-development/news/2026/05/government-of-canada-announces-a-new-1-billion-business-development-bank-of-canada-program-and-500-million-in-additional-funding-for-the-regional-t.html": {
       "hash": "3b58c01da596f3345541432f88f758cd",
       "length": 11215,
-      "lastModified": "Wed, 30 Dec 2026 00:36:42 GMT",
+      "lastModified": "Wed, 30 Dec 2026 15:05:39 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.canada.ca/en/department-finance/news/2026/08/support-for-canadian-workers-and-businesses-affected-by-us-tariffs.html": {
       "hash": "677ad9b44002b69250e4d5b79c94b741",
       "length": 5502,
-      "lastModified": "Tue, 29 Dec 2026 20:38:57 GMT",
+      "lastModified": "Wed, 30 Dec 2026 15:04:43 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.bdc.ca/en/financing/pivot-grow-loan": {
@@ -1335,7 +1337,7 @@
     "https://www.canada.ca/en/services/benefits/ei/temporary-measures-for-major-economic-conditions.html": {
       "hash": "610a3fb3dea9f4787d42901a25c7503e",
       "length": 3362,
-      "lastModified": "Tue, 29 Dec 2026 22:33:23 GMT",
+      "lastModified": "Wed, 30 Dec 2026 02:54:56 GMT",
       "lastRead": "2026-12-30"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-04-08/html/sor-dors64-eng.html": {
@@ -1351,8 +1353,8 @@
     "https://feddev-ontario.canada.ca/en/funding-southern-ontario/regional-tariff-response-initiative-southern-ontario": {
       "hash": "2ea8c6453b18678a0ea220fac0a3e74f",
       "length": 4778,
-      "etag": "W/\"1798591013\"",
-      "lastModified": "Wed, 30 Dec 2026 00:36:53 GMT",
+      "etag": "W/\"1798643149\"",
+      "lastModified": "Wed, 30 Dec 2026 15:05:49 GMT",
       "lastRead": "2026-12-30"
     },
     "https://agriculture.canada.ca/en/department/initiatives/national-food-security-strategy": {
@@ -1364,7 +1366,7 @@
     "https://www.canada.ca/en/economic-development-southern-ontario/news/2026/09/eligible-businesses-and-organizations-in-southern-ontario-can-now-apply-for-support-through-the-enhanced-regional-tariff-response-initiative.html": {
       "hash": "63db8571814fa5e989ed2a110a733dfc",
       "length": 5222,
-      "lastModified": "Wed, 30 Dec 2026 00:36:58 GMT",
+      "lastModified": "Wed, 30 Dec 2026 15:05:54 GMT",
       "lastRead": "2026-12-30"
     },
     "https://ceefc-cfuec.ca/letl-factsheet/": {
@@ -1392,7 +1394,7 @@
     "https://www.canada.ca/en/employment-social-development/programs/training-agreements/workforce-tariff-response.html": {
       "hash": "53d27476bef8d0230b5c040ab60e7619",
       "length": 5391,
-      "lastModified": "Wed, 30 Dec 2026 00:37:06 GMT",
+      "lastModified": "Wed, 30 Dec 2026 13:35:37 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.bdc.ca/en/solutions/forestry-support-program": {
@@ -1413,14 +1415,14 @@
     "https://www.pm.gc.ca/en/news/news-releases/2026/10/21/prime-minister-carney-and-premier-ford-launch-new-action-plan-protect": {
       "hash": "1e4a490789b1e766802489288f9442b3",
       "length": 8501,
-      "etag": "\"1798528209\"",
-      "lastModified": "Tue, 29 Dec 2026 07:10:09 GMT",
-      "lastRead": "2026-12-29"
+      "etag": "\"1798614919\"",
+      "lastModified": "Wed, 30 Dec 2026 07:15:19 GMT",
+      "lastRead": "2026-12-30"
     },
     "https://www.canada.ca/en/innovation-science-economic-development/news/2026/10/prime-minister-carney-and-premier-ford-launch-new-action-plan-to-protect-workers-from-tariffs-and-strengthen-ontario-industries.html": {
       "hash": "376c52f7767b2b23252350c448460ff0",
       "length": 6338,
-      "lastModified": "Wed, 30 Dec 2026 00:18:40 GMT",
+      "lastModified": "Wed, 30 Dec 2026 02:32:14 GMT",
       "lastRead": "2026-12-30"
     },
     "https://news.ontario.ca/en/release/1008173": {
@@ -1452,7 +1454,7 @@
     "https://www.canada.ca/en/department-finance/news/2026/08/canada-announces-targeted-countermeasures-and-substantive-support-for-workers-and-businesses-in-response-to-us-tariffs.html": {
       "hash": "e650e547d9b2a3a6b68846b31f41f356",
       "length": 9375,
-      "lastModified": "Tue, 29 Dec 2026 21:13:42 GMT",
+      "lastModified": "Wed, 30 Dec 2026 14:16:01 GMT",
       "lastRead": "2026-12-30"
     },
     "https://orders-in-council.canada.ca/attachment.php?attach=49480&lang=en&pc-number=2026-1269": {
@@ -1473,21 +1475,21 @@
     "https://www.canada.ca/en/department-finance/news/2026/07/canada-imposes-provisional-safeguard-tariff-on-imports-of-wood-cabinets-and-vanities-to-protect-canadian-manufacturers-and-workers.html": {
       "hash": "3a085067dd885a41846aabb5f6b04c52",
       "length": 4358,
-      "lastModified": "Wed, 30 Dec 2026 00:37:32 GMT",
+      "lastModified": "Wed, 30 Dec 2026 15:06:29 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.citt-tcce.gc.ca/en/safeguard-inquiries/safeguard-public-hearings": {
       "hash": "f1206f9152f2a2f1f5085f207756f479",
       "length": 964,
-      "etag": "\"1798591053\"",
-      "lastModified": "Wed, 30 Dec 2026 00:37:33 GMT",
+      "etag": "\"1798643190\"",
+      "lastModified": "Wed, 30 Dec 2026 15:06:30 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.citt-tcce.gc.ca/en/safeguard-inquiries/active-safeguard-inquiries": {
       "hash": "cd87fcdcb1ab7e7068db1cc1dfa62a08",
       "length": 360,
-      "etag": "\"1798591055\"",
-      "lastModified": "Wed, 30 Dec 2026 00:37:35 GMT",
+      "etag": "\"1798643191\"",
+      "lastModified": "Wed, 30 Dec 2026 15:06:31 GMT",
       "lastRead": "2026-12-30"
     },
     "https://gazette.gc.ca/rp-pr/p2/2026/2026-12-02/html/sor-dors238-eng.html": {
@@ -1533,7 +1535,7 @@
     "https://www.canada.ca/en/department-finance/news/2026/11/canada-moves-forward-with-final-safeguard-measure-on-canned-vegetables-imports-to-protect-canadian-producers.html": {
       "hash": "f6feacca249d6042df6d42888374bef8",
       "length": 4894,
-      "lastModified": "Wed, 30 Dec 2026 00:37:47 GMT",
+      "lastModified": "Wed, 30 Dec 2026 13:59:31 GMT",
       "lastRead": "2026-12-30"
     },
     "https://orders-in-council.canada.ca/attachment.php?attach=49298&lang=en&pc-number=2026-1093": {
@@ -1549,36 +1551,36 @@
     "https://www.pm.gc.ca/en/news/readouts/2026/10/11/prime-minister-carney-speaks-president-united-states-donald-j-trump": {
       "hash": "c3b5deb7b4af3a0fe6c8113cb8e5addf",
       "length": 780,
-      "etag": "\"1798529490\"",
-      "lastModified": "Tue, 29 Dec 2026 07:31:30 GMT",
-      "lastRead": "2026-12-29"
+      "etag": "\"1798617346\"",
+      "lastModified": "Wed, 30 Dec 2026 07:55:46 GMT",
+      "lastRead": "2026-12-30"
     },
     "https://www.pm.gc.ca/en/news/speeches/2026/10/21/prime-minister-carney-and-premier-ford-launch-new-action-plan-protect": {
       "hash": "32476fc45ab84d100a6b5a42f15182aa",
       "length": 11033,
-      "etag": "\"1798533268\"",
-      "lastModified": "Tue, 29 Dec 2026 08:34:28 GMT",
-      "lastRead": "2026-12-29"
+      "etag": "\"1798614589\"",
+      "lastModified": "Wed, 30 Dec 2026 07:09:49 GMT",
+      "lastRead": "2026-12-30"
     },
     "https://www.canada.ca/en/global-affairs/news/2026/10/minister-leblanc-chairs-meeting-of-advisory-committee-on-canada-us-economic-relations-to-discuss-current-trade-situation-and-opportunities.html": {
       "hash": "9b147f50b6e34b091f0e76f8e8e5cbdf",
       "length": 2754,
-      "lastModified": "Wed, 30 Dec 2026 00:37:58 GMT",
+      "lastModified": "Wed, 30 Dec 2026 15:06:55 GMT",
       "lastRead": "2026-12-30"
     },
     "https://www.pm.gc.ca/en/news/readouts/2026/11/18/prime-minister-carney-meets-president-united-states-donald-j-trump": {
       "hash": "f6b3e0a702aa23c5b854ca1a8ccc18b6",
       "length": 592,
-      "etag": "\"1798529118\"",
-      "lastModified": "Tue, 29 Dec 2026 07:25:18 GMT",
-      "lastRead": "2026-12-29"
+      "etag": "\"1798614513\"",
+      "lastModified": "Wed, 30 Dec 2026 07:08:33 GMT",
+      "lastRead": "2026-12-30"
     },
     "https://www.pm.gc.ca/en/news/readouts/2026/11/17/prime-minister-carney-meets-president-mexico-claudia-sheinbaum": {
       "hash": "ca6a6b46a0d1d1de543cbdf714520615",
       "length": 2708,
-      "etag": "\"1798528313\"",
-      "lastModified": "Tue, 29 Dec 2026 07:11:53 GMT",
-      "lastRead": "2026-12-29"
+      "etag": "\"1798619919\"",
+      "lastModified": "Wed, 30 Dec 2026 08:38:39 GMT",
+      "lastRead": "2026-12-30"
     }
   },
   "dates": {
