@@ -373,6 +373,24 @@
       "reviewed": "2026-12-08"
     },
     {
+      "id": "ACT_CLAIM_CUSMA_ON_ENTRY",
+      "text": "If you sell to the United States, ask your US customer or its broker to confirm that CUSMA is being claimed on every entry of your goods.",
+      "note": "Since 24 July 2026 Canadian goods owe a 10 percent US tariff unless they enter duty-free under CUSMA or have another exemption. That includes products with no ordinary US duty, for which CUSMA may never have been claimed. Check that your goods meet the CUSMA rules of origin, and give the customer a certification of origin. If a claim was missed, ask the broker now: the time limit for a late claim is one year from import.",
+      "by": "Now",
+      "urgent": false,
+      "doors": [
+        "business"
+      ],
+      "shocks": [
+        "US_S301_2026-07"
+      ],
+      "sectors": [],
+      "seasons": [],
+      "family": false,
+      "refer": null,
+      "reviewed": "2027-01-01"
+    },
+    {
       "id": "ACT_DOCUMENT_US_CONTENT",
       "text": "If you export CUSMA-qualifying mobile industrial equipment, give your US customer records of its US content.",
       "note": "Until 31 December 2027 the US Section 232 duty on these machines is charged only on the non-US content, with up to 40 percent of the value counted as US content. Since 14 October, US content means parts made or substantially transformed in the United States plus US-melted or US-smelted metal. The importer has to show it, so confirm with your broker what records they need.",

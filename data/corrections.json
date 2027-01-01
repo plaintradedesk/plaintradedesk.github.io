@@ -2,6 +2,11 @@
   "corrections": [
     {
       "date": "1 Jan 2027",
+      "what": "An earlier entry of the same date says the 10 percent Section 301 tariff \"does not have a record of its own\". It now has one.",
+      "detail": "The record covers who owes the tariff, the CUSMA exemption and how it is claimed, the other exemptions, and how the tariff meets the Section 338 and Section 232 duties. The record on the ended emergency tariff now points to it, and there is a step for businesses that sell to the United States. The earlier entry is left as it was written, because this log is not edited."
+    },
+    {
+      "date": "1 Jan 2027",
       "what": "The counter-tariff record named steel among the goods covered and said the counter-tax on US inputs can be refunded, without saying that steel and aluminum have different refund rules.",
       "detail": "Finance Canada's list covers two orders. The 294 steel and aluminum items on it are charged under the older steel and aluminum surtax order, and steel inputs imported since 1 February 2026 no longer qualify for the input refund, with exceptions such as steel for vehicles and aircraft. The steel and aluminum record already said so. The counter-tariff record and its remission step now say it too and point there."
     },
