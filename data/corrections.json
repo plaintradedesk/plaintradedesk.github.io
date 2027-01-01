@@ -2,6 +2,11 @@
   "corrections": [
     {
       "date": "1 Jan 2027",
+      "what": "The plain text on the United States metal tariffs said \"Metal itself\" pays 50 percent. That was not true of refined copper.",
+      "detail": "Refined copper, such as cathode, and unwrought copper alloys paid no Section 232 duty until 1 January 2027, when a proclamation of 30 December 2026 put 15 percent on them, rising to 30 percent on 1 January 2028. The text now says which metal pays 50 percent and gives the refined copper rate separately. The business and policy texts had described the 50 percent tier by its legal categories and did not say this."
+    },
+    {
+      "date": "1 Jan 2027",
       "what": "The support record gave 2 million dollars for liquidity and 3 million in combined non-repayable funding as the Regional Tariff Response Initiative's limits for every business. Since 22 December mid-sized businesses can get more.",
       "detail": "FedDev Ontario's program page was changed on 22 December 2026. A business with 50 to 499 full-time equivalents can now get up to 5 million dollars for liquidity and up to 6 million combined; the limits for a business with up to 49 are still 2 million and 3 million. The record also gave the initiative's national total as 3.45 billion dollars. The page now says over 5.6 billion, a figure that includes support for food production as well as for businesses affected by tariffs. The record was right when it was checked on 16 December and was behind the source after the page changed."
     },
