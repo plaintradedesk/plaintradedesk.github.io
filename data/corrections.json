@@ -1,6 +1,11 @@
 {
   "corrections": [
     {
+      "date": "1 Jan 2027",
+      "what": "The support record gave 2 million dollars for liquidity and 3 million in combined non-repayable funding as the Regional Tariff Response Initiative's limits for every business. Since 22 December mid-sized businesses can get more.",
+      "detail": "FedDev Ontario's program page was changed on 22 December 2026. A business with 50 to 499 full-time equivalents can now get up to 5 million dollars for liquidity and up to 6 million combined; the limits for a business with up to 49 are still 2 million and 3 million. The record also gave the initiative's national total as 3.45 billion dollars. The page now says over 5.6 billion, a figure that includes support for food production as well as for businesses affected by tariffs. The record was right when it was checked on 16 December and was behind the source after the page changed."
+    },
+    {
       "date": "22 Dec 2026",
       "what": "The steel and aluminum record gave Canada's surtax as 50 percent for everything it covers since 8 September. Some goods stayed at 25 percent.",
       "detail": "SOR/2026-187 moved most listed goods to 50 percent but kept 25 percent for 2 aluminum and 21 steel tariff items, in Schedules 1 and 2: aluminum and steel household and sanitary ware, stove parts, radiators and air heaters, and leaf springs. The policy text already named the two rates; the plain and business texts and the rate line did not, and told importers to price everything at 50 percent. All of them now give both rates."
