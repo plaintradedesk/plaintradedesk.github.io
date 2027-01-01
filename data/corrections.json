@@ -2,6 +2,11 @@
   "corrections": [
     {
       "date": "1 Jan 2027",
+      "what": "The import ban record said Canadian cars, trucks and car parts pay the 50 percent Section 338 duty, and a step for Peel said motor vehicles are on the Section 338 list. Ordinary cars, pickups and core car parts are not on it.",
+      "detail": "The US proclamation behind part of that list has motor vehicles in its title, and the site took the title for the contents. The list itself has only three kinds of vehicle: golf carts and similar vehicles, gasoline vehicles of 1,000 cc or less, and motorcycles over 800 cc. Cars, light trucks and their parts pay a different US duty, 25 percent under Section 232, which this site did not cover until now and which has its own record from today. The step now points to that record."
+    },
+    {
+      "date": "1 Jan 2027",
       "what": "The plain text on the United States metal tariffs said \"Metal itself\" pays 50 percent. That was not true of refined copper.",
       "detail": "Refined copper, such as cathode, and unwrought copper alloys paid no Section 232 duty until 1 January 2027, when a proclamation of 30 December 2026 put 15 percent on them, rising to 30 percent on 1 January 2028. The text now says which metal pays 50 percent and gives the refined copper rate separately. The business and policy texts had described the 50 percent tier by its legal categories and did not say this."
     },

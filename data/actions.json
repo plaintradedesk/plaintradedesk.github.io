@@ -526,15 +526,16 @@
     },
     {
       "id": "ACT_AUTO_AND_PARTS_IN_PEEL",
-      "text": "If you are in auto or parts, note that motor vehicles are on the Section 338 list, contrary to a lot of early commentary.",
-      "note": "This matters more in Peel and Windsor-Essex than anywhere else in the country.",
+      "text": "If you make or ship car parts to the United States, check now whether yours are on the core parts list for the 35 percent duty.",
+      "note": "The 35 percent is signed but has no start date yet, and may start within a week of a US notice. The list covers engines, transmissions, axles, suspension, steering, bodies, chassis and lithium-ion batteries. Parts on it that qualify under CUSMA pay nothing today and would pay on their non-US content, so your US importer will need your origin and US content records.",
       "by": "Now",
       "urgent": false,
       "doors": [
+        "business",
         "place"
       ],
       "shocks": [
-        "US_S338_2026-08"
+        "US_S232_AUTOS"
       ],
       "sectors": [
         "auto"
@@ -542,7 +543,7 @@
       "seasons": [],
       "family": false,
       "refer": null,
-      "reviewed": "2026-12-08"
+      "reviewed": "2027-01-01"
     },
     {
       "id": "ACT_MAP_YOUR_AREA",
