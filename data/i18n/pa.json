@@ -1244,7 +1244,7 @@
       "t": ""
     },
     "shocks.TALKS_SUSPENDED_2026-08.plain": {
-      "en": "Canada walked away from a deal in August rather than sign one it judged bad. On 18 November the Prime Minister met the President at a summit in China. Canada's account says they talked about the work under way toward a trade agreement and agreed to keep at it. It gives no terms and no date, and neither the American tariffs that set off this dispute nor Canada's counter-tariffs have changed since. Plan on the current tariffs lasting until a deal is actually signed and published.",
+      "en": "Canada walked away from a deal in August rather than sign one it judged bad. On 18 November the Prime Minister met the President at a summit in China. Canada's account says they talked about the work under way toward a trade agreement and agreed to keep at it. It gives no terms and no date. The American tariffs that set off this dispute and Canada's counter-tariffs are the same today as they were then. On 31 December the President signed an order to raise the separate US tariff on Canadian cars and main car parts from 25 to 35 percent. It has not started, and no start date has been published. The Prime Minister said the same day that Canada will respond if it does start. Both of them also said that day that a trade agreement is possible, and neither gave terms or a date. Plan on the current tariffs lasting until a deal is actually signed and published.",
       "t": ""
     },
     "shocks.TALKS_SUSPENDED_2026-08.facts[0].label": {
@@ -1276,7 +1276,15 @@
       "t": ""
     },
     "shocks.TALKS_SUSPENDED_2026-08.facts[3].value": {
-      "en": "US Section 338 duties and Canada's counter-tariffs unchanged as of 22 December 2026",
+      "en": "US Section 338 duties and Canada's counter-tariffs unchanged as of 1 January 2027",
+      "t": ""
+    },
+    "shocks.TALKS_SUSPENDED_2026-08.facts[4].label": {
+      "en": "Signed, not in force",
+      "t": ""
+    },
+    "shocks.TALKS_SUSPENDED_2026-08.facts[4].value": {
+      "en": "US duty of 35 percent on Canadian cars and core parts, signed 31 December",
       "t": ""
     },
     "actions.ACT_ASK_EMPLOYER_EXPOSURE.text": {
