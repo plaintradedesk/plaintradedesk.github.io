@@ -412,7 +412,7 @@ each naming the record and saying what is wrong with it.
 |:---|:---|
 | 1 Unsourced record | A shock has an empty `sources` array, or a source is missing its label or its URL |
 | 2 Stale record | A shock's `verified` date is more than **30 days** old, or is in the future. The site itself shows a softer flag at 21 days. Also a step whose `reviewed` date is more than **60 days** old, or whose `until` has passed |
-| 3 Missing register | A shock is missing or empty on any of `plain`, `operator`, `policy` |
+| 3 Missing register | A shock is missing or empty on any of `plain`, `operator`, `policy`, or one of them has a line starting with `- ` or a single line break inside a paragraph. The card breaks only at a blank line, so either would show as one run-on paragraph |
 | 4 Orphaned action | An action's `doors` is empty, or it points at a shock id that does not exist |
 | 5 Vocabulary mismatch | A `status` is not valid for that record's `evidence_class` |
 | 6 Season distinctness | Two People-door seasons produce action sets differing by fewer than two steps, or a season produces none at all |

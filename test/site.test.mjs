@@ -518,6 +518,28 @@ const editJson = (dir, name, fn) => {
   }
 
   {
+    // The metals record showed five duty tiers as one paragraph, because the
+    // card breaks only at a blank line. Each fault alone, in its own register,
+    // and then the same text written the way the card can show.
+    const dir = tempRepo();
+    editJson(dir, 'shocks.json', d => {
+      d.shocks[0].operator = 'Find your tier:\n\n- Steel: 50 percent.\n\n- Copper: 15 percent.';
+      d.shocks[1].policy = 'Steel pays 50 percent.\nCopper pays 15 percent.';
+    });
+    const r = build(dir, ['--validate-only']);
+    ok('gate 3 fails the build on a hyphen list in a register, and names it',
+       r.code !== 0 && new RegExp(`gate 3.*${shockData[0].id}[^]*operator register has a line starting with "- "`).test(r.out));
+    ok('gate 3 fails the build on a single line break inside a paragraph, and names it',
+       r.code !== 0 && new RegExp(`gate 3.*${shockData[1].id}[^]*policy register has a single line break`).test(r.out));
+    editJson(dir, 'shocks.json', d => {
+      d.shocks[0].operator = 'Find your tier:\n\nSteel: 50 percent.\n\nCopper - the refined kind: 15 percent.';
+      d.shocks[1].policy = 'Steel pays 50 percent.\n\nCopper pays 15 percent.';
+    });
+    ok('the same text in paragraphs of its own passes', build(dir, ['--validate-only']).code === 0);
+    rmSync(dir, { recursive: true, force: true });
+  }
+
+  {
     const dir = tempRepo();
     editJson(dir, 'shocks.json', d => { d.shocks[2].status = 'forecast'; });
     const r = build(dir);

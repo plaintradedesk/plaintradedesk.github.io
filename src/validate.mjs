@@ -102,9 +102,22 @@ export function validateData(data, ctx) {
       }
     }
 
-    // Gate 3. Missing register.
+    // Gate 3. Missing register, or one the card cannot show as written. The card
+    // starts a new paragraph only at a blank line, so a hyphen list or a lone
+    // line break comes out as one run-on paragraph. Five duty tiers stood like
+    // that on the live metals record until 1 January 2027.
     for (const reg of REGISTERS) {
-      if (!isText(s[reg])) r.fail(3, id, `the ${reg} register is missing or empty`);
+      if (!isText(s[reg])) { r.fail(3, id, `the ${reg} register is missing or empty`); continue; }
+      const item = s[reg].match(/^[ \t]*- .*/m);
+      if (item) {
+        r.fail(3, id, `the ${reg} register has a line starting with "- ": "${item[0].trim().slice(0, 60)}". ` +
+          `The page does not draw lists. Write each item as its own paragraph, without the hyphen.`);
+      }
+      const broken = s[reg].split(/\n\n+/).map(p => p.trim()).find(p => p.includes('\n'));
+      if (broken) {
+        r.fail(3, id, `the ${reg} register has a single line break inside the paragraph "${broken.slice(0, 60).split('\n')[0]}". ` +
+          `The page would run the lines together. Leave a blank line between paragraphs.`);
+      }
     }
 
     // Gate 1. Unsourced record.
