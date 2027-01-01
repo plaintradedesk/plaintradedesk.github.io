@@ -2,6 +2,11 @@
   "corrections": [
     {
       "date": "1 Jan 2027",
+      "what": "The record on the ended emergency tariff said that what the US charges Canadian goods now is in the Section 338 and Section 232 metals records. That left out a 10 percent tariff in force since 24 July 2026.",
+      "detail": "The US Trade Representative's Section 301 action on forced labour puts 10 percent on products of Canada that do not enter duty-free under CUSMA, with listed exemptions that include goods paying the Section 232 duties. Nothing on this site mentioned it. The record now names it and cites the notice and US Customs' guidance. It does not have a record of its own."
+    },
+    {
+      "date": "1 Jan 2027",
       "what": "The import ban record said Canadian cars, trucks and car parts pay the 50 percent Section 338 duty, and a step for Peel said motor vehicles are on the Section 338 list. Ordinary cars, pickups and core car parts are not on it.",
       "detail": "The US proclamation behind part of that list has motor vehicles in its title, and the site took the title for the contents. The list itself has only three kinds of vehicle: golf carts and similar vehicles, gasoline vehicles of 1,000 cc or less, and motorcycles over 800 cc. Cars, light trucks and their parts pay a different US duty, 25 percent under Section 232, which this site did not cover until now and which has its own record from today. The step now points to that record."
     },
